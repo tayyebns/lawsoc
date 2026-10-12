@@ -126,7 +126,7 @@ export function SalwaSociety() {
       </section>
       <div className={styles.bottom}>
         <p>Built with ✨ questionable judgement ✨</p>
-        <Link href="/">Take me back to the sensible website →</Link>
+        <Link href="/society">Take me back to the sensible website →</Link>
         <small>A joke page. Please do not cite this in court.</small>
       </div>
     </div>

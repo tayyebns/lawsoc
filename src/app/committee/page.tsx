@@ -13,7 +13,7 @@ import { committeeMembers } from "@/data/committeeMembers";
 export const metadata: Metadata = {
   title: "Committee",
   description:
-    "Meet the 2026/27 BCU Law & Debating Society executive committee, Armaanpreet Singh, Mursal Hottak, Gia Dhami, and Dora Smida.",
+    "Meet the 2026/27 BCU Law & Debating Society executive committee, Armaanpreet Singh, Mursal Hottak, and Gia Dhami.",
 };
 
 export default function CommitteePage() {

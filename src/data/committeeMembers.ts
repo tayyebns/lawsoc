@@ -51,15 +51,4 @@ export const committeeMembers: CommitteeMember[] = [
     photo: "/images/committee/gia-dhami.jpg",
     slug: "gia-dhami",
   },
-  {
-    id: 4,
-    name: "Dora Smida",
-    position: "Participation & Inclusion Executive",
-    year: "LLB Law, Birmingham City University",
-    bio: "Dora Smida is a Law student at Birmingham City University and serves as Participation & Inclusion Executive for the BCU Law Society. Passionate about fostering an engaging and welcoming environment, she works to ensure students from all backgrounds feel represented, supported, and encouraged to get involved in society activities and opportunities. Alongside her studies, Dora has developed valuable experience through community-focused and public service roles, strengthening her communication, teamwork, and interpersonal skills. She is committed to helping students make the most of their university experience by increasing participation in events, competitions, networking opportunities, and professional development initiatives that support future careers in the legal profession.",
-    email: "lawsociety@bcusu.com",
-    linkedin: "https://www.linkedin.com/in/dora-smida-514204228/",
-    photo: "/images/committee/dora-smida.jpg",
-    slug: "dora-smida",
-  },
 ];
