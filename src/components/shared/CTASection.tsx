@@ -29,7 +29,7 @@ export function CTASection({
               >
                 {heading}
               </h2>
-              <p className="mt-5 text-white/40 text-base font-light leading-relaxed max-w-xl">
+              <p className="mt-5 text-white/60 text-base font-light leading-relaxed max-w-xl">
                 {subheading}
               </p>
             </div>
@@ -52,7 +52,7 @@ export function CTASection({
                   <path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </a>
-              <p className="text-white/20 text-xs font-sans">Via BCU Students&rsquo; Union</p>
+              <p className="text-white/60 text-xs font-sans">Via BCU Students&rsquo; Union</p>
             </div>
 
           </div>

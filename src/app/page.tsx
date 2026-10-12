@@ -1,10 +1,12 @@
+import { requestTime } from "@/lib/requestTime";
+import { LatestSection } from "@/components/home/LatestSection";
 import type { Metadata } from "next";
-import { HeroSection }    from "@/components/home/HeroSection";
+import { HeroSection } from "@/components/home/HeroSection";
 import { MissionSection } from "@/components/home/MissionSection";
-import { EventsPreview }  from "@/components/home/EventsPreview";
+import { EventsPreview } from "@/components/home/EventsPreview";
 import { BenefitsSection } from "@/components/home/BenefitsSection";
-import { StatsSection }   from "@/components/home/StatsSection";
-import { CTASection }     from "@/components/shared/CTASection";
+import { StatsSection } from "@/components/home/StatsSection";
+import { CTASection } from "@/components/shared/CTASection";
 
 export const metadata: Metadata = {
   title: "BCU Law & Debating Society | Shape Your Legal Career",
@@ -12,12 +14,14 @@ export const metadata: Metadata = {
     "BCU Law & Debating Society, from mock trials to networking dinners, the premier student-led society at Birmingham City University dedicated to professional excellence since 2017.",
 };
 
-export default function HomePage() {
+export default async function HomePage() {
+  const now = await requestTime();
   return (
     <>
       <HeroSection />
+      <LatestSection now={now} />
       <MissionSection />
-      <EventsPreview />
+      <EventsPreview initialNow={now} />
       <BenefitsSection />
       <StatsSection />
       <CTASection />

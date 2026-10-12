@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 import { siteConfig } from "@/data/siteConfig";
 
 // Exponential ease-out: feels natural, not mechanical
@@ -9,7 +10,10 @@ const ease = [0.25, 0.46, 0.45, 0.94] as const;
 
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen bg-navy-900 flex flex-col overflow-hidden" aria-label="Hero">
+    <section
+      className="relative min-h-screen bg-navy-900 flex flex-col overflow-hidden"
+      aria-label="Hero"
+    >
       {/* Grid texture */}
       <div
         className="absolute inset-0 opacity-[0.025]"
@@ -21,9 +25,18 @@ export function HeroSection() {
       />
 
       {/* Watermark crest */}
-      <div className="absolute right-0 top-[15%] bottom-[18%] w-[30vw] max-w-[380px] hidden lg:flex items-center justify-center pointer-events-none" aria-hidden="true">
+      <div
+        className="absolute right-0 top-[15%] bottom-[18%] w-[30vw] max-w-[380px] hidden lg:flex items-center justify-center pointer-events-none"
+        aria-hidden="true"
+      >
         <div className="relative w-full h-full opacity-[0.045]">
-          <Image src="/images/branding/Logo.png" alt="" fill className="object-contain" sizes="380px" />
+          <Image
+            src="/images/branding/Logo.png"
+            alt=""
+            fill
+            className="object-contain"
+            sizes="380px"
+          />
         </div>
         <div className="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-gold-500/20 to-transparent" />
       </div>
@@ -39,7 +52,9 @@ export function HeroSection() {
           <span className="w-5 h-px bg-gold-500/50" aria-hidden="true" />
           {siteConfig.university}
         </p>
-        <p className="section-label text-white/20 hidden md:block">Est. {siteConfig.foundedYear}</p>
+        <p className="section-label text-white/60 hidden md:block">
+          Est. {siteConfig.foundedYear}
+        </p>
       </motion.div>
 
       {/* Headline */}
@@ -69,8 +84,10 @@ export function HeroSection() {
         transition={{ duration: 0.65, ease, delay: 0.5 }}
       >
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-7">
-          <p className="text-white/50 text-base md:text-lg font-light leading-relaxed max-w-md">
-            Shape your legal career with BCU&rsquo;s premier student-led society, dedicated to professional excellence since {siteConfig.foundedYear}.
+          <p className="text-white/60 text-base md:text-lg font-light leading-relaxed max-w-md">
+            Shape your legal career with BCU&rsquo;s premier student-led
+            society, dedicated to professional excellence since{" "}
+            {siteConfig.foundedYear}.
           </p>
           <div className="flex flex-wrap items-center gap-3 flex-shrink-0">
             {/* Primary CTA — dominant */}
@@ -81,17 +98,28 @@ export function HeroSection() {
               className="group inline-flex items-center gap-2.5 bg-gold-500 text-navy-900 font-sans text-[0.65rem] font-semibold tracking-[0.18em] uppercase px-8 py-4 hover:bg-gold-400 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-300"
             >
               Join Our Society
-              <svg className="w-3 h-3 transition-transform duration-200 group-hover:translate-x-0.5" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-                <path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              <svg
+                className="w-3 h-3 transition-transform duration-200 group-hover:translate-x-0.5"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M1 6h10M7 2l4 4-4 4"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
               </svg>
             </a>
             {/* Secondary */}
-            <a
+            <Link
               href="/events"
-              className="inline-flex items-center gap-2 text-white/50 font-sans text-[0.65rem] font-semibold tracking-[0.16em] uppercase hover:text-white transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500"
+              className="inline-flex items-center gap-2 text-white/60 font-sans text-[0.65rem] font-semibold tracking-[0.16em] uppercase hover:text-white transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500"
             >
               Explore Events
-            </a>
+            </Link>
           </div>
         </div>
       </motion.div>

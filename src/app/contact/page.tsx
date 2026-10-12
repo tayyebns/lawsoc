@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageHero }      from "@/components/shared/PageHero";
-import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/AnimatedSection";
-import { contactLinks }  from "@/data/contactLinks";
-import { siteConfig }    from "@/data/siteConfig";
+import { PageHero } from "@/components/shared/PageHero";
+import {
+  AnimatedSection,
+  StaggerContainer,
+  StaggerItem,
+} from "@/components/ui/AnimatedSection";
+import { contactLinks } from "@/data/contactLinks";
+import { siteConfig } from "@/data/siteConfig";
 import { committeeMembers } from "@/data/committeeMembers";
 
 export const metadata: Metadata = {
@@ -13,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const keyContacts = committeeMembers.filter((m) =>
-  ["President", "Secretary"].includes(m.position)
+  ["President", "Secretary"].includes(m.position),
 );
 
 export default function ContactPage() {
@@ -21,7 +25,11 @@ export default function ContactPage() {
     <>
       <PageHero
         label="Contact"
-        title={<>Get In <em className="not-italic text-gold-400">Touch</em></>}
+        title={
+          <>
+            Get In <em className="not-italic text-gold-400">Touch</em>
+          </>
+        }
         description="Questions about events, membership, or working with us? Reach us directly."
       />
 
@@ -35,7 +43,7 @@ export default function ContactPage() {
             </p>
             <a
               href={`mailto:${siteConfig.email}`}
-              className="group inline-block"
+              className="group inline-block max-w-full break-all"
               aria-label={`Email BCU Law & Debating Society at ${siteConfig.email}`}
             >
               <p
@@ -45,7 +53,9 @@ export default function ContactPage() {
                 {siteConfig.email}
               </p>
             </a>
-            <p className="text-ink-400 text-sm font-light mt-4">{contactLinks.responseTime}</p>
+            <p className="text-ink-400 text-sm font-light mt-4">
+              {contactLinks.responseTime}
+            </p>
           </AnimatedSection>
         </div>
       </section>
@@ -58,20 +68,20 @@ export default function ContactPage() {
               {
                 label: "Instagram",
                 value: "@bcu.lawsociety",
-                href:  contactLinks.instagram,
-                note:  "Event announcements & society news",
+                href: contactLinks.instagram,
+                note: "Event announcements & society news",
               },
               {
                 label: "LinkedIn",
                 value: "bculawsociety",
-                href:  contactLinks.linkedin,
-                note:  "Professional updates & opportunities",
+                href: contactLinks.linkedin,
+                note: "Professional updates & opportunities",
               },
               {
                 label: "BCU Students’ Union",
                 value: "bcusu.com/organisation/law",
-                href:  contactLinks.bcusu,
-                note:  "Membership & official page",
+                href: contactLinks.bcusu,
+                note: "Membership & official page",
               },
             ].map((ch, i) => (
               <a
@@ -79,18 +89,29 @@ export default function ContactPage() {
                 href={ch.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`group flex flex-col justify-between p-8 bg-white hover:bg-cream-50 transition-colors duration-200 ${i !== 0 ? "border-t md:border-t-0 md:border-l border-ink-100" : ""}`}
+                className={`group flex min-w-0 flex-col justify-between p-8 bg-white hover:bg-cream-50 transition-colors duration-200 ${i !== 0 ? "border-t md:border-t-0 md:border-l border-ink-100" : ""}`}
               >
                 <div>
                   <p className="section-label text-gold-500 mb-3">{ch.label}</p>
-                  <p className="font-serif text-xl text-navy-900 font-light group-hover:text-navy-700 transition-colors leading-snug">
+                  <p className="font-serif text-xl break-words text-navy-900 font-light group-hover:text-navy-700 transition-colors leading-snug">
                     {ch.value}
                   </p>
                 </div>
                 <div className="flex items-end justify-between mt-6">
                   <p className="text-ink-400 text-xs font-light">{ch.note}</p>
-                  <svg className="w-3.5 h-3.5 text-ink-300 group-hover:text-gold-500 transition-colors flex-shrink-0 ml-3" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-                    <path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                  <svg
+                    className="w-3.5 h-3.5 text-ink-300 group-hover:text-gold-500 transition-colors flex-shrink-0 ml-3"
+                    viewBox="0 0 12 12"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M1 6h10M7 2l4 4-4 4"
+                      stroke="currentColor"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
                   </svg>
                 </div>
               </a>
@@ -117,16 +138,18 @@ export default function ContactPage() {
               <StaggerItem key={member.id}>
                 <div className="bg-white p-8 md:p-10 flex flex-col h-full">
                   <div className="flex-1">
-                    <p className="section-label text-gold-500 mb-2">{member.position}</p>
-                    <Link
-                      href={`/committee/${member.slug}`}
-                      className="group"
-                    >
+                    <p className="section-label text-gold-500 mb-2">
+                      {member.position}
+                    </p>
+                    <Link href={`/committee/${member.slug}`} className="group">
                       <h3 className="font-serif text-2xl text-navy-900 font-light group-hover:text-navy-700 transition-colors leading-snug">
                         {member.name}
                       </h3>
                     </Link>
-                    <div className="w-6 h-px bg-gold-500 mt-5 mb-5" aria-hidden="true" />
+                    <div
+                      className="w-6 h-px bg-gold-500 mt-5 mb-5"
+                      aria-hidden="true"
+                    />
                     <p className="text-ink-500 text-sm leading-relaxed font-light line-clamp-2">
                       {member.bio.split(". ")[0]}.
                     </p>
@@ -138,8 +161,19 @@ export default function ContactPage() {
                         className="group/link inline-flex items-center gap-1.5 font-sans text-[0.65rem] font-semibold tracking-widest uppercase text-navy-900 hover:text-gold-600 transition-colors border-b border-navy-900/20 hover:border-gold-500 pb-0.5"
                       >
                         Email
-                        <svg className="w-3 h-3 transition-transform duration-200 group-hover/link:translate-x-0.5" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-                          <path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                        <svg
+                          className="w-3 h-3 transition-transform duration-200 group-hover/link:translate-x-0.5"
+                          viewBox="0 0 12 12"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M1 6h10M7 2l4 4-4 4"
+                            stroke="currentColor"
+                            strokeWidth="1.5"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                          />
                         </svg>
                       </a>
                     )}
@@ -156,7 +190,6 @@ export default function ContactPage() {
           </StaggerContainer>
         </div>
       </section>
-
     </>
   );
 }

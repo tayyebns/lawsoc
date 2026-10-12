@@ -44,7 +44,7 @@ export function BenefitsSection() {
                 <em className="not-italic text-gold-400">Membership</em>
               </h2>
               <div className="w-10 h-px bg-gold-500 mt-8 mb-8" aria-hidden="true" />
-              <p className="text-white/45 text-sm leading-relaxed font-light">
+              <p className="text-white/60 text-sm leading-relaxed font-light">
                 We go beyond the classroom to prepare you for a successful legal career in every
                 dimension that matters.
               </p>
@@ -72,7 +72,7 @@ export function BenefitsSection() {
                   <div className="grid grid-cols-12 gap-4 py-9 group min-h-[100px] items-start">
                     {/* Number */}
                     <div className="col-span-2 sm:col-span-1 pt-1">
-                      <span className="font-serif text-2xl text-white/12 font-light select-none">
+                      <span className="font-serif text-2xl text-white/40 font-light select-none">
                         {String(i + 1).padStart(2, "0")}
                       </span>
                     </div>
@@ -81,7 +81,7 @@ export function BenefitsSection() {
                       <h3 className="font-serif text-2xl md:text-[1.6rem] text-white font-light leading-snug mb-3">
                         {benefit.title}
                       </h3>
-                      <p className="text-white/45 text-sm leading-relaxed font-light">
+                      <p className="text-white/60 text-sm leading-relaxed font-light">
                         {benefit.body}
                       </p>
                     </div>

@@ -11,17 +11,33 @@ interface MobileMenuProps {
   currentPath: string;
 }
 
-export function MobileMenu({ isOpen, onClose, navLinks, currentPath }: MobileMenuProps) {
+export function MobileMenu({
+  isOpen,
+  onClose,
+  navLinks,
+  currentPath,
+}: MobileMenuProps) {
+  const drawerRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
 
   // Focus the close button when menu opens
   useEffect(() => {
-    if (isOpen) closeRef.current?.focus();
+    if (!isOpen) return;
+    const previous = document.activeElement as HTMLElement | null;
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeRef.current?.focus();
+    return () => {
+      document.body.style.overflow = overflow;
+      previous?.focus();
+    };
   }, [isOpen]);
 
   // Close on Escape
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
   }, [onClose]);
@@ -41,6 +57,24 @@ export function MobileMenu({ isOpen, onClose, navLinks, currentPath }: MobileMen
 
       {/* Drawer */}
       <div
+        ref={drawerRef}
+        inert={!isOpen}
+        style={{ visibility: isOpen ? "visible" : "hidden" }}
+        onKeyDown={(event) => {
+          if (event.key !== "Tab") return;
+          const items =
+            drawerRef.current?.querySelectorAll<HTMLElement>("a[href], button");
+          if (!items?.length) return;
+          const first = items[0],
+            last = items[items.length - 1];
+          if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+          } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+          }
+        }}
         role="dialog"
         aria-modal="true"
         aria-label="Navigation menu"
@@ -50,15 +84,27 @@ export function MobileMenu({ isOpen, onClose, navLinks, currentPath }: MobileMen
       >
         {/* Header */}
         <div className="flex items-center justify-between px-6 h-16 border-b border-white/10">
-          <p className="font-serif text-white text-base font-light">Navigation</p>
+          <p className="font-serif text-white text-base font-light">
+            Navigation
+          </p>
           <button
             ref={closeRef}
             onClick={onClose}
             className="text-white/60 hover:text-white transition-colors p-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded"
             aria-label="Close menu"
           >
-            <svg className="w-5 h-5" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M4 4l12 12M16 4L4 16" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+            <svg
+              className="w-5 h-5"
+              viewBox="0 0 20 20"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 4l12 12M16 4L4 16"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+              />
             </svg>
           </button>
         </div>
@@ -77,7 +123,10 @@ export function MobileMenu({ isOpen, onClose, navLinks, currentPath }: MobileMen
                 >
                   {label}
                   {isActive(href) && (
-                    <span className="w-1 h-1 rounded-full bg-gold-500" aria-hidden="true" />
+                    <span
+                      className="w-1 h-1 rounded-full bg-gold-500"
+                      aria-hidden="true"
+                    />
                   )}
                 </Link>
               </li>
@@ -95,11 +144,22 @@ export function MobileMenu({ isOpen, onClose, navLinks, currentPath }: MobileMen
             className="flex items-center justify-center gap-2 w-full bg-gold-500 text-navy-900 font-sans text-xs font-semibold tracking-[0.15em] uppercase py-4 hover:bg-gold-400 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-300"
           >
             Join Our Society
-            <svg className="w-3 h-3" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-              <path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            <svg
+              className="w-3 h-3"
+              viewBox="0 0 12 12"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M1 6h10M7 2l4 4-4 4"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
             </svg>
           </a>
-          <p className="text-center text-white/30 text-[0.65rem] tracking-wider mt-4">
+          <p className="text-center text-white/60 text-[0.65rem] tracking-wider mt-4">
             BCU Law &amp; Debating Society © {new Date().getFullYear()}
           </p>
         </div>

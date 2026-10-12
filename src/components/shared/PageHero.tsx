@@ -35,7 +35,7 @@ export function PageHero({ label, title, description, children }: PageHeroProps)
               {title}
             </h1>
             {description && (
-              <p className="mt-6 text-white/50 text-base md:text-lg font-light leading-relaxed max-w-2xl">
+              <p className="mt-6 text-white/60 text-base md:text-lg font-light leading-relaxed max-w-2xl">
                 {description}
               </p>
             )}

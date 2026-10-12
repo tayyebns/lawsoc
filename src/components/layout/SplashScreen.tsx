@@ -13,9 +13,12 @@ export function SplashScreen() {
     // Show once per session only
     if (!sessionStorage.getItem("splash")) {
       sessionStorage.setItem("splash", "1");
-      setVisible(true);
+      const frame = requestAnimationFrame(() => setVisible(true));
       const t = setTimeout(() => setVisible(false), 2400);
-      return () => clearTimeout(t);
+      return () => {
+        cancelAnimationFrame(frame);
+        clearTimeout(t);
+      };
     }
   }, []);
 
@@ -30,7 +33,6 @@ export function SplashScreen() {
           aria-hidden="true"
         >
           <div className="flex flex-col items-center gap-5">
-
             {/* Logo */}
             <motion.div
               className="relative w-20 h-20"
@@ -71,7 +73,6 @@ export function SplashScreen() {
               transition={{ duration: 0.55, ease, delay: 0.75 }}
               style={{ width: "2.5rem" }}
             />
-
           </div>
         </motion.div>
       )}

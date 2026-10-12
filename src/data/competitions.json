@@ -1,0 +1,24 @@
+{
+  "debating": {
+    "season": "2026/27",
+    "participants": [],
+    "rounds": [],
+    "competitions": [],
+    "documents": {}
+  },
+  "mooting": {
+    "season": "2026/27",
+    "participants": [],
+    "rounds": [],
+    "competitions": [
+      {
+        "id": "grand-moot-2026",
+        "title": "The Grand Moot",
+        "scope": "external",
+        "eventSlugs": ["the-grand-moot-november-2026"],
+        "description": "A collaborative mooting competition with ELSA Birmingham at the University of Birmingham."
+      }
+    ],
+    "documents": {}
+  }
+}

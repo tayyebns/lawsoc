@@ -18,6 +18,7 @@ Founded in 2017, the society has grown into one of Birmingham City University's 
 ## Key Features
 
 ### Home Page
+
 The homepage introduces the society, its purpose, and the value it provides to members. It highlights:
 
 - Professional excellence initiatives
@@ -29,6 +30,7 @@ The homepage introduces the society, its purpose, and the value it provides to m
 The site positions itself as a hub for students seeking to enhance their employability and professional readiness within the legal sector. 【1-ce208d】
 
 ### About Section
+
 The About page provides:
 
 - Society history and background
@@ -40,6 +42,7 @@ The About page provides:
 The page emphasises the importance of practical experience, professional networking, and commercial awareness for aspiring legal professionals. 【2-01e8fa】
 
 ### Events Platform
+
 The Events section allows visitors to explore:
 
 - Upcoming events
@@ -52,12 +55,15 @@ The Events section allows visitors to explore:
 The website promotes events designed to accelerate students' legal and professional development. 【3-3ade83】
 
 ### Committee Information
+
 The website includes a dedicated committee section where visitors can learn about the executive team responsible for managing and developing the society. 【1-ce208d】
 
 ### Publications
+
 Members and visitors can access society publications and informational content through the Publications area of the site. 【1-ce208d】
 
 ### Contact & Membership
+
 The platform provides:
 
 - Society contact information
@@ -86,7 +92,13 @@ Developed by Tayyeb Nadeem Somro. Maintained by Houssame-Eddine Ait Moulay.
 Home
 ├── About
 ├── Events
+├── Competitions
 ├── Committee
 ├── Publications
 ├── Contact
 └── Join Our Society
+
+## Society hub maintenance
+
+See [Content management](docs/CONTENT-MANAGEMENT.md) for events, weekly results, announcements, resources, photography, missing content and the proposed Achievements feature. Run `npm test`, `npm run typecheck`, `npm run lint` and `npm run build` before deploying.
+```

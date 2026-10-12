@@ -31,7 +31,7 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
           />
         ) : (
           <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-navy-800 to-navy-950">
-            <span className="font-serif text-5xl text-white/20 font-light select-none">
+            <span className="font-serif text-5xl text-white/60 font-light select-none">
               {getInitials(member.name)}
             </span>
           </div>

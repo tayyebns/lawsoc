@@ -9,18 +9,19 @@ import { MobileMenu } from "./MobileMenu";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 const navLinks = [
-  { href: "/",             label: "Home"         },
-  { href: "/about",        label: "About"        },
-  { href: "/events",       label: "Events"       },
-  { href: "/committee",    label: "Committee"    },
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/events", label: "Events" },
+  { href: "/competitions", label: "Competitions" },
+  { href: "/committee", label: "Committee" },
   { href: "/publications", label: "Publications" },
-  { href: "/contact",      label: "Contact"      },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function Navbar() {
-  const pathname  = usePathname();
-  const [scrolled, setScrolled]   = useState(false);
-  const [menuOpen, setMenuOpen]   = useState(false);
+  const pathname = usePathname();
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -31,7 +32,9 @@ export function Navbar() {
   // Lock body scroll when menu open
   useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
-    return () => { document.body.style.overflow = ""; };
+    return () => {
+      document.body.style.overflow = "";
+    };
   }, [menuOpen]);
 
   const isActive = (href: string) =>
@@ -41,9 +44,10 @@ export function Navbar() {
     <>
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300
-          ${scrolled
-            ? "bg-navy-900/98 backdrop-blur-sm shadow-[0_1px_0_rgba(201,165,90,0.15)]"
-            : "bg-navy-900"
+          ${
+            scrolled
+              ? "bg-navy-900/98 backdrop-blur-sm shadow-[0_1px_0_rgba(201,165,90,0.15)]"
+              : "bg-navy-900"
           }`}
       >
         <nav
@@ -82,10 +86,11 @@ export function Navbar() {
               <li key={href}>
                 <Link
                   href={href}
-                  className={`relative px-4 py-2 font-sans text-[0.7rem] font-semibold tracking-[0.14em] uppercase transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded
-                    ${isActive(href)
-                      ? "text-gold-400"
-                      : "text-white/70 hover:text-white"
+                  className={`relative px-2 xl:px-3 py-2 font-sans text-[0.7rem] font-semibold tracking-[0.14em] uppercase transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded
+                    ${
+                      isActive(href)
+                        ? "text-gold-400"
+                        : "text-white/70 hover:text-white"
                     }`}
                   aria-current={isActive(href) ? "page" : undefined}
                 >
@@ -111,8 +116,19 @@ export function Navbar() {
               className="hidden md:inline-flex items-center gap-2 font-sans text-[0.65rem] font-semibold tracking-[0.16em] uppercase bg-gold-500 text-navy-900 px-5 py-2.5 hover:bg-gold-400 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-300"
             >
               Join Our Society
-              <svg className="w-3 h-3" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-                <path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              <svg
+                className="w-3 h-3"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M1 6h10M7 2l4 4-4 4"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
               </svg>
             </a>
 
