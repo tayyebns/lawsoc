@@ -81,7 +81,7 @@ The existing Contact form is a UI demonstration with no mail backend. That pre-e
 
 Rounds 1 and 2 were transcribed from the supplied score sheets on 17 October 2026. The update timestamp records website import time, not the original publication date. Session date ranges come from the corresponding event posters. Scores are per-round and are added for cumulative standings; Round 3 results have not been supplied. The Round 2 sheet lists Mirah (46) below Bilal (41.5); history therefore sorts by actual points. No winners have been inferred.
 
-The organiser confirmed on 17 October 2026 that Adna (Round 2) is Adna Yusuf (Round 1), and Malaikah (Round 2) is Malaika (Round 1). Each pair shares one participant ID for cumulative standings. Round tables retain each original spelling via `nameAsPublished`.
+The organiser confirmed on 17 October 2026 that Adna (Round 2) is Adna Yusuf (Round 1), and Malaikah (Round 2) is Malaika (Round 1). Each pair shares one participant ID for cumulative standings. The organiser subsequently confirmed the preferred spelling is Malaikah; this correction is applied in the overall standings and both round tables. The stable participant ID remains `malaika` to preserve score references. Other names retain their original spellings via `nameAsPublished`.
 
 ## Imported internal mooting scores
 
