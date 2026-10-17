@@ -35,8 +35,15 @@
     }
   ],
   "podcast": {
-    "description": "The society’s podcast will be available here. Episode details and Spotify links are awaiting publication.",
-    "episodes": []
+    "description": "Listen to The Thrive Tutor Law Podcast, including its feature on BCU Law and Debating Society.",
+    "episodes": [
+      {
+        "id": "thrive-tutor-bcu-law-debating-society",
+        "title": "The Thrive Tutor Law Podcast: BCU Law and Debating Society",
+        "description": "A podcast feature on BCU Law and Debating Society."
+      }
+    ],
+    "spotifyUrl": "https://open.spotify.com/show/2dz8O28TTfDbCLEGOKpSiL"
   },
   "albums": []
 }

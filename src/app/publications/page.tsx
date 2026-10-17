@@ -129,14 +129,16 @@ export default function PublicationsPage() {
                       </p>
                     )}
                     <p className="text-ink-500 mt-3">{episode.description}</p>
-                    {episode.spotifyUrl ? (
+                    {episode.spotifyUrl || podcast.spotifyUrl ? (
                       <a
                         className="hub-link"
-                        href={episode.spotifyUrl}
+                        href={episode.spotifyUrl ?? podcast.spotifyUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        Listen to {episode.title} on Spotify ↗
+                        {episode.spotifyUrl
+                          ? `Listen to ${episode.title} on Spotify ↗`
+                          : "Browse episodes on Spotify ↗"}
                       </a>
                     ) : (
                       <p className="text-ink-500 text-sm mt-3">
