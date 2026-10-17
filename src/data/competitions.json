@@ -22,7 +22,10 @@
         "description": "Debate Season 1 includes rounds on organ sales, infidelity, the UK’s parliamentary monarchy system and software piracy, plus an advertised bonus speed-debate at the Sikhs in Law Gameshow Night. Results are awaiting publication."
       }
     ],
-    "documents": {}
+    "documents": {
+      "handbook": "/documents/bcu-debating-handbook-2026-27.docx",
+      "markSheet": "/documents/bcu-debating-marksheet-2026-27.docx"
+    }
   },
   "mooting": {
     "season": "2026/27",
@@ -49,6 +52,9 @@
         "description": "Season 1 mooting competition, with Round 1 on 7 October and a criminal law Round 2 on 21 October 2026. Results are awaiting publication."
       }
     ],
-    "documents": {}
+    "documents": {
+      "handbook": "/documents/bcu-mooting-handbook-2026-27.docx",
+      "markSheet": "/documents/bcu-mooting-marksheet-2026-27.docx"
+    }
   }
 }
