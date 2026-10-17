@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Link from "next/link";
+import { CompetitionNavigation } from "./CompetitionNavigation";
 import { siteConfig } from "@/data/siteConfig";
 
 interface MobileMenuProps {
@@ -110,11 +111,11 @@ export function MobileMenu({
         </div>
 
         {/* Nav links */}
-        <nav className="flex-1 px-6 py-8">
+        <nav className="flex-1 overflow-y-auto px-6 py-8">
           <ul className="space-y-1" role="list">
             {navLinks.map(({ href, label }) => (
               <li key={href}>
-                <Link
+                {href === "/competitions" ? <CompetitionNavigation mobile onNavigate={onClose} /> : <Link
                   href={href}
                   onClick={onClose}
                   className={`flex items-center justify-between py-3.5 font-sans text-sm font-medium tracking-wide border-b border-white/10 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded
@@ -128,7 +129,7 @@ export function MobileMenu({
                       aria-hidden="true"
                     />
                   )}
-                </Link>
+                </Link>}
               </li>
             ))}
           </ul>

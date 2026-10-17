@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/shared/PageHero";
 import { CompetitionSection } from "@/components/competitions/CompetitionSection";
@@ -23,18 +24,18 @@ export default function CompetitionsPage() {
           aria-label="Competition disciplines"
           className="flex flex-wrap gap-6"
         >
-          <a
-            href="#debating"
+          <Link
+            href="/competitions/debate"
             className="text-gold-400 underline underline-offset-8"
           >
-            Debating ↓
-          </a>
-          <a
-            href="#mooting"
+            Debate →
+          </Link>
+          <Link
+            href="/competitions/moot"
             className="text-gold-400 underline underline-offset-8"
           >
-            Mooting ↓
-          </a>
+            Moot →
+          </Link>
         </nav>
       </PageHero>
       <div className="max-w-7xl mx-auto px-6 lg:px-10">

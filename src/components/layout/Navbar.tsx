@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { CompetitionNavigation } from "./CompetitionNavigation";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { siteConfig } from "@/data/siteConfig";
@@ -84,7 +85,7 @@ export function Navbar() {
           <ul className="hidden lg:flex items-center gap-1" role="list">
             {navLinks.map(({ href, label }) => (
               <li key={href}>
-                <Link
+                {href === "/competitions" ? <CompetitionNavigation  /> : <Link
                   href={href}
                   className={`relative px-2 xl:px-3 py-2 font-sans text-[0.7rem] font-semibold tracking-[0.14em] uppercase transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded
                     ${
@@ -101,7 +102,7 @@ export function Navbar() {
                       aria-hidden="true"
                     />
                   )}
-                </Link>
+                </Link>}
               </li>
             ))}
           </ul>
