@@ -3,7 +3,6 @@ import Image from "next/image";
 import { PageHero } from "@/components/shared/PageHero";
 import { EmptyState } from "@/components/shared/EmptyState";
 import { ResourceLibrary } from "@/components/publications/ResourceLibrary";
-import { PhotographyGallery } from "@/components/publications/PhotographyGallery";
 import { CTASection } from "@/components/shared/CTASection";
 import { hub } from "@/data/hub";
 import { publications } from "@/data/publications";
@@ -11,7 +10,7 @@ import { formatDate } from "@/lib/events";
 export const metadata: Metadata = {
   title: "Publications",
   description:
-    "The society journal, member resources, podcast and photography.",
+    "The society journal, member resources and podcast.",
 };
 export default function PublicationsPage() {
   const podcast = hub.podcast;
@@ -31,7 +30,7 @@ export default function PublicationsPage() {
           aria-label="Publication categories"
           className="flex flex-wrap gap-6"
         >
-          {["Journal", "Resources", "Photography"].map((label) => (
+          {["Journal", "Resources"].map((label) => (
             <a
               key={label}
               href={`#${label.toLowerCase()}`}
@@ -150,14 +149,6 @@ export default function PublicationsPage() {
               </div>
             )}
           </div>
-        </section>
-        <section
-          id="photography"
-          className="hub-section border-t border-ink-200"
-        >
-          <p className="section-label mb-3">Society life</p>
-          <h2 className="text-4xl text-navy-900 mb-8">Photography</h2>
-          <PhotographyGallery albums={hub.albums} />
         </section>
       </div>
       <CTASection
