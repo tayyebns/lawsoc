@@ -1,7 +1,13 @@
+import { OverallDebateLeaderboard } from "./OverallDebateLeaderboard";
 import Link from "next/link";
 import { events } from "@/data/events";
 import type { CompetitionData, Discipline } from "@/data/competitions";
-import { leaderboard, orderedRounds, roundStandings } from "@/lib/leaderboard";
+import {
+  leaderboard,
+  orderedRounds,
+  roundStandings,
+  participantBreakdown,
+} from "@/lib/leaderboard";
 import { formatDate } from "@/lib/events";
 import { EventCard } from "@/components/shared/EventCard";
 import { EmptyState } from "@/components/shared/EmptyState";
@@ -63,7 +69,9 @@ export function CompetitionSection({
       <div id={`${discipline}-leaderboard`} className="mb-14 scroll-mt-24">
         <p className="section-label mb-3">Season standings</p>
         <h3 className="text-3xl text-navy-900 mb-4">
-          {title === "Debating" ? "Debate" : title} Leaderboard
+          {discipline === "debating"
+            ? "Overall Debate Leaderboard"
+            : "Mooting Leaderboard"}
         </h3>
         <p className="text-ink-500 text-sm mb-6">
           Accumulated scores across published rounds. Equal scores share a
@@ -86,6 +94,14 @@ export function CompetitionSection({
           <EmptyState
             title="The season starts here"
             description="No scores have been published yet. Rankings and movement will appear once verified round results are available."
+          />
+        ) : discipline === "debating" ? (
+          <OverallDebateLeaderboard
+            rows={rows}
+            season={data.season}
+            breakdowns={Object.fromEntries(
+              rows.map((row) => [row.id, participantBreakdown(data.rounds, row.id)]),
+            )}
           />
         ) : (
           <div

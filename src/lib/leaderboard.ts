@@ -106,3 +106,23 @@ export function validateCompetition(data: CompetitionData) {
     }
   }
 }
+
+// A missing result stays unknown rather than being presented as a zero score.
+export function participantBreakdown(rounds: Round[], participantId: string) {
+  let cumulative = 0;
+  return orderedRounds(rounds).map((round) => {
+    const result = round.results.find(
+      (entry) => entry.participantId === participantId,
+    );
+    if (result) cumulative += result.score;
+    return {
+      id: round.id,
+      number: round.number,
+      title: round.title,
+      date: round.date,
+      startDate: round.startDate,
+      score: result?.score ?? null,
+      cumulative,
+    };
+  });
+}

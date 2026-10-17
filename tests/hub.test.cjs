@@ -327,3 +327,19 @@ test("round history sorts the supplied points and preserves published name varia
   assert.equal(rows.find(row => row.nameAsPublished === "Adna").score, 49);
   assert.ok(rows.every(row => row.winner === undefined));
 });
+
+test("participant breakdown orders rounds and preserves decimals and missing scores", () => {
+  const { participantBreakdown } = require("../src/lib/leaderboard.ts");
+  const data = competitionData.debating;
+  const reversed = [...data.rounds].reverse();
+  assert.deepEqual(participantBreakdown(reversed, "salwa").map(r => [r.number, r.score, r.cumulative]), [[1, 54.6, 54.6], [2, 57.5, 112.1]]);
+  assert.deepEqual(participantBreakdown(reversed, "jamie").map(r => [r.score, r.cumulative]), [[61.5, 61.5], [null, 61.5]]);
+  assert.deepEqual(participantBreakdown(reversed, "uzair").map(r => [r.score, r.cumulative]), [[null, 0], [50, 50]]);
+  assert.deepEqual(participantBreakdown([], "salwa"), []);
+  assert.equal(reversed[0].number, 2);
+});
+
+test("participant breakdown distinguishes an actual zero from an absent result", () => {
+  const { participantBreakdown } = require("../src/lib/leaderboard.ts");
+  assert.deepEqual(participantBreakdown([round(1, [["a", 0]]), round(2, [["b", 5]])], "a").map(r => r.score), [0, null]);
+});
