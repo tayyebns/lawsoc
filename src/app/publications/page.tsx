@@ -93,21 +93,6 @@ export default function PublicationsPage() {
               <div className="md:col-span-2">
                 <p className="section-label mb-3">Listen & learn</p>
                 <h3 className="text-3xl text-navy-900 mb-4">Society Podcast</h3>
-                <p className="text-ink-500">{podcast.description}</p>
-                {podcast.spotifyUrl ? (
-                  <a
-                    className="hub-link"
-                    href={podcast.spotifyUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Listen to the society podcast on Spotify ↗
-                  </a>
-                ) : (
-                  <p className="text-ink-500 text-sm mt-5">
-                    Spotify link coming soon.
-                  </p>
-                )}
               </div>
             </div>
             {podcast.episodes.length === 0 ? (
