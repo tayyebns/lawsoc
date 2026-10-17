@@ -1,6 +1,39 @@
 {
   "announcements": [],
-  "resources": [],
+  "resources": [
+    {
+      "id": "debating-handbook-2026-27",
+      "title": "Debating Handbook & Guide (2026/27)",
+      "description": "Guidance on debate structure, research, oral submissions, professional conduct and assessment.",
+      "category": "Debating",
+      "href": "/documents/bcu-debating-handbook-2026-27.docx",
+      "format": "Document"
+    },
+    {
+      "id": "mooting-handbook-2026-27",
+      "title": "Mooting Handbook & Guide (2026/27)",
+      "description": "Guidance on moot preparation, legal research, skeleton arguments, oral submissions and professional conduct.",
+      "category": "Mooting",
+      "href": "/documents/bcu-mooting-handbook-2026-27.docx",
+      "format": "Document"
+    },
+    {
+      "id": "debating-marksheet-2026-27",
+      "title": "Debating Mark Sheet (2026/27)",
+      "description": "The society’s debating assessment sheet, with scoring criteria, performance descriptors and space for judge notes.",
+      "category": "Debating",
+      "href": "/documents/bcu-debating-marksheet-2026-27.docx",
+      "format": "Document"
+    },
+    {
+      "id": "mooting-marksheet-2026-27",
+      "title": "Mooting Mark Sheet (2026/27)",
+      "description": "The society’s mooting assessment sheet, with scoring criteria, performance descriptors and space for judge notes.",
+      "category": "Mooting",
+      "href": "/documents/bcu-mooting-marksheet-2026-27.docx",
+      "format": "Document"
+    }
+  ],
   "podcast": {
     "description": "The society’s podcast will be available here. Episode details and Spotify links are awaiting publication.",
     "episodes": []
