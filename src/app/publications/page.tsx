@@ -124,10 +124,20 @@ export default function PublicationsPage() {
                           ? `Listen to ${episode.title} on Spotify ↗`
                           : "Browse episodes on Spotify ↗"}
                       </a>
-                    ) : (
+                    ) : !episode.applePodcastsUrl ? (
                       <p className="text-ink-500 text-sm mt-3">
                         Episode link pending.
                       </p>
+                    ) : null}
+                    {episode.applePodcastsUrl && (
+                      <a
+                        className="hub-link block"
+                        href={episode.applePodcastsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Listen to {episode.title} on Apple Podcasts ↗
+                      </a>
                     )}
                   </article>
                 ))}

@@ -47,6 +47,7 @@ export interface Podcast {
     description: string;
     date?: string;
     spotifyUrl?: string;
+    applePodcastsUrl?: string;
   }[];
 }
 export const hub = data as {
