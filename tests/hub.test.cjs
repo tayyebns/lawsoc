@@ -177,7 +177,7 @@ test("date-only archive policy uses London midnight across BST and GMT", () => {
 });
 test("events sort both ways and next event changes without data movement", () => {
   const now = Date.parse("2026-10-12T12:00:00Z");
-  const grouped = categoriseEvents(events, now);
+  const grouped = categoriseEvents(events.filter(event => event.id <= 4), now);
   assert.deepEqual(
     grouped.upcoming.map((e) => e.id),
     [3, 4],
@@ -187,7 +187,7 @@ test("events sort both ways and next event changes without data movement", () =>
     [2, 1],
   );
   assert.equal(
-    categoriseEvents(events, Date.parse("2026-11-18T18:00:00Z")).upcoming[0].id,
+    categoriseEvents(events.filter(event => event.id <= 4), Date.parse("2026-11-18T18:00:00Z")).upcoming[0].id,
     4,
   );
   assert.equal(

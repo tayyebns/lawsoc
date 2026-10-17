@@ -3,7 +3,25 @@
     "season": "2026/27",
     "participants": [],
     "rounds": [],
-    "competitions": [],
+    "competitions": [
+      {
+        "id": "debate-season-1-2026",
+        "title": "Debate Season 1",
+        "scope": "internal",
+        "eventSlugs": [
+          "debate-season-1-round-1-in-person-2026",
+          "debate-season-1-round-1-online-2026",
+          "debate-season-1-round-2-in-person-2026",
+          "debate-season-1-round-2-online-2026",
+          "debate-season-1-round-3-in-person-2026",
+          "debate-season-1-round-3-online-2026",
+          "debate-season-1-round-4-in-person-2026",
+          "debate-season-1-round-4-online-2026",
+          "sikhs-in-law-gameshow-october-2026"
+        ],
+        "description": "Debate Season 1 includes rounds on organ sales, infidelity, the UK’s parliamentary monarchy system and software piracy, plus an advertised bonus speed-debate at the Sikhs in Law Gameshow Night. Results are awaiting publication."
+      }
+    ],
     "documents": {}
   },
   "mooting": {
@@ -15,8 +33,20 @@
         "id": "grand-moot-2026",
         "title": "The Grand Moot",
         "scope": "external",
-        "eventSlugs": ["the-grand-moot-november-2026"],
+        "eventSlugs": [
+          "the-grand-moot-november-2026"
+        ],
         "description": "A collaborative mooting competition with ELSA Birmingham at the University of Birmingham."
+      },
+      {
+        "id": "mooting-season-1-2026",
+        "title": "Mooting Competition: Season 1",
+        "scope": "internal",
+        "eventSlugs": [
+          "mooting-season-1-round-1-october-2026",
+          "mooting-season-1-round-2-october-2026"
+        ],
+        "description": "Season 1 mooting competition, with Round 1 on 7 October and a criminal law Round 2 on 21 October 2026. Results are awaiting publication."
       }
     ],
     "documents": {}
