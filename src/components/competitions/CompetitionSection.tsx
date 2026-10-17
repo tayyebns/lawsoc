@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { events } from "@/data/events";
 import type { CompetitionData, Discipline } from "@/data/competitions";
-import { leaderboard, orderedRounds } from "@/lib/leaderboard";
+import { leaderboard, orderedRounds, roundStandings } from "@/lib/leaderboard";
 import { formatDate } from "@/lib/events";
 import { EventCard } from "@/components/shared/EventCard";
 import { EmptyState } from "@/components/shared/EmptyState";
@@ -150,6 +150,13 @@ export function CompetitionSection({
         <h3 className="text-3xl text-navy-900 mb-6">
           Round Results and History
         </h3>
+        {data.rounds.length > 0 && (
+          <p className="text-ink-500 text-sm mb-6">
+            Round tables use the names recorded on each score sheet and are
+            ordered by points. Score ranks are calculated from those points;
+            winners are shown only when recorded.
+          </p>
+        )}
         {data.rounds.length === 0 ? (
           <EmptyState
             title="Results awaiting publication"
@@ -161,7 +168,9 @@ export function CompetitionSection({
             .map((round) => (
               <details key={round.id} className="hub-card mb-4" id={round.id}>
                 <summary className="cursor-pointer text-navy-900 font-semibold">
-                  Round {round.number}: {round.title} · {formatDate(round.date)}
+                  Round {round.number}: {round.title} · {" "}
+                  {round.startDate && `${formatDate(round.startDate)} – `}
+                  {formatDate(round.date)}
                 </summary>
                 <p className="text-ink-500 mt-4">
                   {
@@ -191,22 +200,23 @@ export function CompetitionSection({
                       <tr>
                         <th scope="col">Participant</th>
                         <th scope="col">Score</th>
-                        <th scope="col">Placement</th>
+                        <th scope="col">Score rank</th>
                         <th scope="col">Winner</th>
                       </tr>
                     </thead>
                     <tbody>
-                      {round.results.map((result) => (
+                      {roundStandings(round).map((result) => (
                         <tr key={result.participantId}>
                           <th scope="row">
                             {
+                              result.nameAsPublished ??
                               data.participants.find(
                                 (p) => p.id === result.participantId,
                               )?.name
                             }
                           </th>
                           <td>{result.score}</td>
-                          <td>{result.placement ?? "Not recorded"}</td>
+                          <td>{result.placement ?? result.rank}</td>
                           <td>
                             {result.winner === undefined
                               ? "Not recorded"

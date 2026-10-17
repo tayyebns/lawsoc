@@ -303,3 +303,27 @@ test("committee current academic years change while historical first-year wins r
   assert.match(secretary.bio, /second-year Law student/);
   assert.match(secretary.bio, /both semesters of her first year/);
 });
+
+test("published debate sheets retain decimal scores and produce cumulative movement", () => {
+  const data = competitionData.debating;
+  const first = data.rounds.find(round => round.id === "debate-season-1-results-round-1-2026");
+  const second = data.rounds.find(round => round.id === "debate-season-1-results-round-2-2026");
+  assert.equal(first.results.length, 15);
+  assert.equal(second.results.length, 12);
+  const rows = leaderboard({ ...data, rounds: [first, second] });
+  assert.deepEqual(rows.slice(0, 3).map(row => [row.name, row.score, row.movement]), [["Kaya", 145.5, 0], ["Luyando", 136, 1], ["Ridwan", 125.5, 5]]);
+  assert.equal(rows.find(row => row.name === "Salwa").score, 112.1);
+  assert.equal(rows.find(row => row.name === "Jamie").rounds, 1);
+  assert.equal(rows.find(row => row.name === "Uzair").movement, null);
+});
+
+test("round history sorts the supplied points and preserves published name variants", () => {
+  const { roundStandings } = require("../src/lib/leaderboard.ts");
+  const round = competitionData.debating.rounds.find(round => round.number === 2);
+  const rows = roundStandings(round);
+  assert.equal(rows.find(row => row.nameAsPublished === "Mirah").rank, 10);
+  assert.equal(rows.find(row => row.nameAsPublished === "Bilal").rank, 11);
+  assert.equal(rows.find(row => row.nameAsPublished === "Malaikah").score, 62.5);
+  assert.equal(rows.find(row => row.nameAsPublished === "Adna").score, 49);
+  assert.ok(rows.every(row => row.winner === undefined));
+});

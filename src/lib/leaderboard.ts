@@ -4,6 +4,18 @@ export function orderedRounds(rounds: Round[]) {
   return [...rounds].sort((a, b) => a.number - b.number);
 }
 
+// Round sheets may not be in score order; calculate rank from the actual points.
+export function roundStandings(round: Round) {
+  return [...round.results]
+    .sort((a, b) =>
+      b.score - a.score || a.participantId.localeCompare(b.participantId),
+    )
+    .map((result) => ({
+      ...result,
+      rank: 1 + round.results.filter((other) => other.score > result.score).length,
+    }));
+}
+
 function standings(data: CompetitionData, rounds: Round[]) {
   const totals = new Map<string, { score: number; rounds: number }>();
   for (const round of rounds) {
@@ -73,6 +85,9 @@ export function validateCompetition(data: CompetitionData) {
       !Number.isInteger(round.number) ||
       round.number < 1 ||
       !Number.isFinite(Date.parse(round.date)) ||
+      (round.startDate !== undefined &&
+        (!Number.isFinite(Date.parse(round.startDate)) ||
+          round.startDate > round.date)) ||
       !Number.isFinite(Date.parse(round.publishedAt))
     )
       throw new Error(`Invalid round: ${round.id}`);

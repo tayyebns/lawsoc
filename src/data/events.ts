@@ -196,7 +196,7 @@ export const events: Event[] = [
     "date": "2026-09-29",
     "time": "Time not recorded",
     "location": "Venue not recorded",
-    "description": "Season 1, Round 1. Motion: “This House Would Legalise the Sale of Human Organs”. This round offered an in-person session and an online session on separate dates. Participant scores and results have not been supplied.",
+    "description": "Season 1, Round 1. Motion: “This House Would Legalise the Sale of Human Organs”. This round offered an in-person session and an online session on separate dates.",
     "competitionId": "debate-season-1-2026",
     "tags": [
       "Round 1",
@@ -211,7 +211,7 @@ export const events: Event[] = [
     "date": "2026-10-01",
     "time": "Time not recorded",
     "location": "Online (platform not recorded)",
-    "description": "Season 1, Round 1. Motion: “This House Would Legalise the Sale of Human Organs”. This round offered an in-person session and an online session on separate dates. Participant scores and results have not been supplied.",
+    "description": "Season 1, Round 1. Motion: “This House Would Legalise the Sale of Human Organs”. This round offered an in-person session and an online session on separate dates.",
     "competitionId": "debate-season-1-2026",
     "tags": [
       "Round 1",
@@ -226,7 +226,7 @@ export const events: Event[] = [
     "date": "2026-10-06",
     "time": "Time not recorded",
     "location": "Venue not recorded",
-    "description": "Season 1, Round 2. Motion: “This House Would Make Infidelity a Criminal Offence”. This round offered an in-person session and an online session on separate dates. Participant scores and results have not been supplied.",
+    "description": "Season 1, Round 2. Motion: “This House Would Make Infidelity a Criminal Offence”. This round offered an in-person session and an online session on separate dates.",
     "competitionId": "debate-season-1-2026",
     "tags": [
       "Round 2",
@@ -241,7 +241,7 @@ export const events: Event[] = [
     "date": "2026-10-08",
     "time": "Time not recorded",
     "location": "Online (platform not recorded)",
-    "description": "Season 1, Round 2. Motion: “This House Would Make Infidelity a Criminal Offence”. This round offered an in-person session and an online session on separate dates. Participant scores and results have not been supplied.",
+    "description": "Season 1, Round 2. Motion: “This House Would Make Infidelity a Criminal Offence”. This round offered an in-person session and an online session on separate dates.",
     "competitionId": "debate-season-1-2026",
     "tags": [
       "Round 2",
@@ -256,7 +256,7 @@ export const events: Event[] = [
     "date": "2026-10-13",
     "time": "Time not recorded",
     "location": "Venue not recorded",
-    "description": "Season 1, Round 3. Motion: “This House Believes that the UK’s Parliamentary monarchy system is outdated”. This round offered an in-person session and an online session on separate dates. Participant scores and results have not been supplied.",
+    "description": "Season 1, Round 3. Motion: “This House Believes that the UK’s Parliamentary monarchy system is outdated”. This round offered an in-person session and an online session on separate dates.",
     "competitionId": "debate-season-1-2026",
     "tags": [
       "Round 3",
@@ -271,7 +271,7 @@ export const events: Event[] = [
     "date": "2026-10-15",
     "time": "Time not recorded",
     "location": "Online (platform not recorded)",
-    "description": "Season 1, Round 3. Motion: “This House Believes that the UK’s Parliamentary monarchy system is outdated”. This round offered an in-person session and an online session on separate dates. Participant scores and results have not been supplied.",
+    "description": "Season 1, Round 3. Motion: “This House Believes that the UK’s Parliamentary monarchy system is outdated”. This round offered an in-person session and an online session on separate dates.",
     "competitionId": "debate-season-1-2026",
     "tags": [
       "Round 3",
@@ -323,7 +323,7 @@ export const events: Event[] = [
     "date": "2026-10-07",
     "time": "Time not recorded",
     "location": "Venue not recorded",
-    "description": "The first round of the society’s Season 1 mooting competition. The promotional poster withheld the case details; no case, participant scores or results have been supplied.",
+    "description": "The first round of the society’s Season 1 mooting competition. The promotional poster withheld the case details. Round 1 final scores are available in the competition record.",
     "competitionId": "mooting-season-1-2026",
     "tags": [
       "Round 1",

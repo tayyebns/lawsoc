@@ -1,8 +1,245 @@
 {
   "debating": {
     "season": "2026/27",
-    "participants": [],
-    "rounds": [],
+    "participants": [
+      {
+        "id": "kaya",
+        "name": "Kaya"
+      },
+      {
+        "id": "adna-yusuf",
+        "name": "Adna Yusuf"
+      },
+      {
+        "id": "luyando",
+        "name": "Luyando"
+      },
+      {
+        "id": "jamie",
+        "name": "Jamie"
+      },
+      {
+        "id": "malaika",
+        "name": "Malaika"
+      },
+      {
+        "id": "mariam",
+        "name": "Mariam"
+      },
+      {
+        "id": "salwa",
+        "name": "Salwa"
+      },
+      {
+        "id": "ridwan",
+        "name": "Ridwan"
+      },
+      {
+        "id": "rafay",
+        "name": "Rafay"
+      },
+      {
+        "id": "nathaniel",
+        "name": "Nathaniel"
+      },
+      {
+        "id": "andrea",
+        "name": "Andrea"
+      },
+      {
+        "id": "mirah",
+        "name": "Mirah"
+      },
+      {
+        "id": "aryan",
+        "name": "Aryan"
+      },
+      {
+        "id": "adham",
+        "name": "Adham"
+      },
+      {
+        "id": "fahima",
+        "name": "Fahima"
+      },
+      {
+        "id": "aisha",
+        "name": "A’isha"
+      },
+      {
+        "id": "uzair",
+        "name": "Uzair"
+      },
+      {
+        "id": "bilal",
+        "name": "Bilal"
+      },
+      {
+        "id": "isa",
+        "name": "Isa"
+      }
+    ],
+    "rounds": [
+      {
+        "id": "debate-season-1-results-round-1-2026",
+        "number": 1,
+        "title": "Legalise the Sale of Human Organs",
+        "startDate": "2026-09-29",
+        "date": "2026-10-01",
+        "publishedAt": "2026-10-17T10:32:54+00:00",
+        "competitionId": "debate-season-1-2026",
+        "eventSlug": "debate-season-1-round-1-in-person-2026",
+        "results": [
+          {
+            "participantId": "kaya",
+            "nameAsPublished": "Kaya",
+            "score": 77
+          },
+          {
+            "participantId": "adna-yusuf",
+            "nameAsPublished": "Adna Yusuf",
+            "score": 71
+          },
+          {
+            "participantId": "luyando",
+            "nameAsPublished": "Luyando",
+            "score": 70.5
+          },
+          {
+            "participantId": "jamie",
+            "nameAsPublished": "Jamie",
+            "score": 61.5
+          },
+          {
+            "participantId": "malaika",
+            "nameAsPublished": "Malaika",
+            "score": 56.5
+          },
+          {
+            "participantId": "mariam",
+            "nameAsPublished": "Mariam",
+            "score": 55
+          },
+          {
+            "participantId": "salwa",
+            "nameAsPublished": "Salwa",
+            "score": 54.6
+          },
+          {
+            "participantId": "ridwan",
+            "nameAsPublished": "Ridwan",
+            "score": 53.5
+          },
+          {
+            "participantId": "rafay",
+            "nameAsPublished": "Rafay",
+            "score": 53
+          },
+          {
+            "participantId": "nathaniel",
+            "nameAsPublished": "Nathaniel",
+            "score": 51
+          },
+          {
+            "participantId": "andrea",
+            "nameAsPublished": "Andrea",
+            "score": 46.5
+          },
+          {
+            "participantId": "mirah",
+            "nameAsPublished": "Mirah",
+            "score": 46
+          },
+          {
+            "participantId": "aryan",
+            "nameAsPublished": "Aryan",
+            "score": 43
+          },
+          {
+            "participantId": "adham",
+            "nameAsPublished": "Adham",
+            "score": 34
+          },
+          {
+            "participantId": "fahima",
+            "nameAsPublished": "Fahima",
+            "score": 31
+          }
+        ]
+      },
+      {
+        "id": "debate-season-1-results-round-2-2026",
+        "number": 2,
+        "title": "Make Infidelity a Criminal Offence",
+        "startDate": "2026-10-06",
+        "date": "2026-10-08",
+        "publishedAt": "2026-10-17T10:32:54+00:00",
+        "competitionId": "debate-season-1-2026",
+        "eventSlug": "debate-season-1-round-2-in-person-2026",
+        "results": [
+          {
+            "participantId": "ridwan",
+            "nameAsPublished": "Ridwan",
+            "score": 72
+          },
+          {
+            "participantId": "kaya",
+            "nameAsPublished": "Kaya",
+            "score": 68.5
+          },
+          {
+            "participantId": "luyando",
+            "nameAsPublished": "Luyando",
+            "score": 65.5
+          },
+          {
+            "participantId": "malaika",
+            "nameAsPublished": "Malaikah",
+            "score": 62.5
+          },
+          {
+            "participantId": "salwa",
+            "nameAsPublished": "Salwa",
+            "score": 57.5
+          },
+          {
+            "participantId": "nathaniel",
+            "nameAsPublished": "Nathaniel",
+            "score": 54.5
+          },
+          {
+            "participantId": "aisha",
+            "nameAsPublished": "A’isha",
+            "score": 52
+          },
+          {
+            "participantId": "uzair",
+            "nameAsPublished": "Uzair",
+            "score": 50
+          },
+          {
+            "participantId": "adna-yusuf",
+            "nameAsPublished": "Adna",
+            "score": 49
+          },
+          {
+            "participantId": "bilal",
+            "nameAsPublished": "Bilal",
+            "score": 41.5
+          },
+          {
+            "participantId": "mirah",
+            "nameAsPublished": "Mirah",
+            "score": 46
+          },
+          {
+            "participantId": "isa",
+            "nameAsPublished": "Isa",
+            "score": 41
+          }
+        ]
+      }
+    ],
     "competitions": [
       {
         "id": "debate-season-1-2026",
@@ -19,7 +256,7 @@
           "debate-season-1-round-4-online-2026",
           "sikhs-in-law-gameshow-october-2026"
         ],
-        "description": "Debate Season 1 includes rounds on organ sales, infidelity, the UK’s parliamentary monarchy system and software piracy, plus an advertised bonus speed-debate at the Sikhs in Law Gameshow Night. Results are awaiting publication."
+        "description": "Debate Season 1 includes rounds on organ sales, infidelity, the UK’s parliamentary monarchy system and software piracy, plus an advertised bonus speed-debate at the Sikhs in Law Gameshow Night. Scores for Rounds 1 and 2 are available below; later results are awaiting publication."
       }
     ],
     "documents": {
@@ -29,8 +266,37 @@
   },
   "mooting": {
     "season": "2026/27",
-    "participants": [],
-    "rounds": [],
+    "participants": [
+      {
+        "id": "kaya",
+        "name": "Kaya"
+      },
+      {
+        "id": "ettiqad",
+        "name": "Ettiqad"
+      }
+    ],
+    "rounds": [
+      {
+        "id": "mooting-season-1-results-round-1-2026",
+        "number": 1,
+        "title": "Season 1, Round 1",
+        "date": "2026-10-07",
+        "publishedAt": "2026-10-17T10:42:55+00:00",
+        "competitionId": "mooting-season-1-2026",
+        "eventSlug": "mooting-season-1-round-1-october-2026",
+        "results": [
+          {
+            "participantId": "kaya",
+            "score": 69
+          },
+          {
+            "participantId": "ettiqad",
+            "score": 36
+          }
+        ]
+      }
+    ],
     "competitions": [
       {
         "id": "grand-moot-2026",
@@ -49,7 +315,7 @@
           "mooting-season-1-round-1-october-2026",
           "mooting-season-1-round-2-october-2026"
         ],
-        "description": "Season 1 mooting competition, with Round 1 on 7 October and a criminal law Round 2 on 21 October 2026. Results are awaiting publication."
+        "description": "Season 1 mooting competition, with Round 1 on 7 October and a criminal law Round 2 on 21 October 2026. Round 1 final scores are available below; Round 2 results are awaiting publication."
       }
     ],
     "documents": {

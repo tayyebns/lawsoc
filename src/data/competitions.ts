@@ -7,6 +7,7 @@ export interface Participant {
 export interface RoundResult {
   participantId: string;
   score: number;
+  nameAsPublished?: string;
   placement?: number;
   winner?: boolean;
 }
@@ -15,6 +16,7 @@ export interface Round {
   number: number;
   title: string;
   date: string;
+  startDate?: string; // First session when a round spans multiple event dates
   publishedAt: string;
   competitionId: string;
   eventSlug?: string;
