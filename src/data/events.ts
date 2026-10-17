@@ -45,10 +45,9 @@ export const events: Event[] = [
     date: "2026-11-18",
     startsAt: "2026-11-18T16:00:00+00:00",
     endsAt: "2026-11-18T18:00:00+00:00",
-    registrationPending: true,
     time: "4:00–6:00 PM",
     location: "University of Birmingham",
-    registrationLink: "https://www.bcusu.com/organisation/law/",
+    registrationLink: "https://luma.com/0ewuo2rn",
     description:
       "Step into the courtroom and develop the skills required to become a confident advocate. An interactive session on mooting and oral advocacy, in collaboration with ELSA Birmingham.",
     fullDescription:
