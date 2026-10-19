@@ -369,17 +369,19 @@ export const events: Event[] = [
     "title": "Mooting Competition: Season 1, Round 2 — Criminal Law",
     "category": "Mooting",
     "date": "2026-10-21",
-    "time": "Time to be confirmed",
-    "location": "Venue to be confirmed",
-    "description": "A criminal law mooting round themed around a fictional investigation into fraud and money laundering. Open to all BCU students.",
-    "registrationPending": true,
+    "time": "16:00–20:00",
+    "location": "Crown Court (C303), Curzon Building",
+    "description": "Season 1, Round 2 of the mooting competition. Case: Criminal Law — Fraud by Misrepresentation.",
     "competitionId": "mooting-season-1-2026",
     "tags": [
       "Round 2",
       "Criminal Law",
       "In Person",
       "Open to all BCU students"
-    ]
+    ],
+    "startsAt": "2026-10-21T16:00:00+01:00",
+    "endsAt": "2026-10-21T20:00:00+01:00",
+    "registrationLink": "https://luma.com/s970elfb"
   },
   {
     "id": 20,
@@ -387,16 +389,21 @@ export const events: Event[] = [
     "title": "Give It a Go: Public Speaking Workshop",
     "category": "Skills",
     "date": "2026-10-22",
-    "time": "5:00 pm",
-    "location": "Crown Court",
+    "time": "17:00–19:00",
+    "location": "Crown Court (C303), Curzon Building",
     "description": "Become a confident speaker at this Give It a Go workshop. Public speaking is a skill, not a talent.",
-    "registrationPending": true,
     "tags": [
       "Workshop",
       "Public Speaking",
       "In Person"
     ],
-    "startsAt": "2026-10-22T17:00:00+01:00"
+    "startsAt": "2026-10-22T17:00:00+01:00",
+    "endsAt": "2026-10-22T19:00:00+01:00",
+    "registrationLink": "https://luma.com/0jqw78fq",
+    "speakers": [
+      "Maryam Ahmed"
+    ],
+    "fullDescription": "Public Speaking for Beginners led by Maryam Ahmed | Head of Development at BCU Law & Debating Society.\nThis workshop will explore the skills to turn your speech into a compelling argument worth listening to.\nWhether you want to develop or practice your skills, sharpen your delivery or learn to command a room, this is the workshop for you."
   },
   {
     "id": 21,
@@ -492,20 +499,21 @@ export const events: Event[] = [
   {
     "id": 25,
     "slug": "halloween-masquerade-october-2026",
-    "title": "Halloween Masquerade Party",
+    "title": "Halloween Night",
     "category": "Social",
     "date": "2026-10-30",
-    "time": "5:00 pm onwards",
-    "location": "The Hive, Curzon Building",
-    "description": "A Halloween masquerade involving multiple university societies, with refreshments, games, a mystery story and prizes for the best Halloween makeup and outfits.",
-    "registrationPending": true,
+    "time": "17:00–20:00",
+    "location": "Venue to be confirmed",
+    "description": "A Halloween social with gaming, refreshments, karaoke, a movie, an award ceremony and society stalls. Halloween attire and masquerade.",
     "tags": [
       "Halloween",
       "Masquerade",
       "Social"
     ],
-    "fullDescription": "A Halloween masquerade event involving multiple university societies, featuring refreshments, games and a mystery story for participants to uncover.\n\nThere will also be prizes for the best Halloween makeup and outfits. Come along, meet students from other societies and enjoy an evening away from lectures, coursework and competitions.\n\nFurther details will be announced closer to the date.",
-    "startsAt": "2026-10-30T17:00:00+00:00"
+    "fullDescription": "BCU Law & Debating Society presents Halloween Night, with gaming, refreshments, karaoke, a movie, an award ceremony and various society stalls. Halloween attire and masquerade.\n\nVenue to be confirmed.",
+    "startsAt": "2026-10-30T17:00:00+00:00",
+    "endsAt": "2026-10-30T20:00:00+00:00",
+    "registrationLink": "https://luma.com/suveahpg"
   },
   {
     "id": 26,
@@ -541,6 +549,235 @@ export const events: Event[] = [
       "Barrister Careers",
       "Chancery",
       "Commercial Law"
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "debate-season-1-round-5-2026",
+    "title": "Debate Season 1 | Round 5",
+    "category": "Debating",
+    "date": "2026-10-27",
+    "startsAt": "2026-10-27T17:00:00+00:00",
+    "endsAt": "2026-10-27T20:00:00+00:00",
+    "time": "17:00–20:00",
+    "registrationLink": "https://luma.com/qgv7ncr1",
+    "location": "Crown Court (C303), Curzon Building",
+    "description": "Round 5 of the society’s first debate season. Motion and format to be announced.",
+    "tags": [
+      "In Person"
+    ],
+    "competitionId": "debate-season-1-2026"
+  },
+  {
+    "id": 29,
+    "slug": "book-club-october-2026",
+    "title": "Book Club",
+    "category": "Social",
+    "date": "2026-10-28",
+    "startsAt": "2026-10-28T17:00:00+00:00",
+    "endsAt": "2026-10-28T19:00:00+00:00",
+    "time": "17:00–19:00",
+    "registrationLink": "https://luma.com/rf39uzim",
+    "location": "Crown Court (C303), Curzon Building",
+    "description": "Bring a favourite book and join Maryam Ahmed for recommendations and discussion across every genre.",
+    "tags": [
+      "In Person"
+    ],
+    "speakers": [
+      "Maryam Ahmed"
+    ],
+    "fullDescription": "Law & Debating Society presents Book Club led by Maryam Ahmed | Head of Development.\nONE ROOM | MANY BOOKS!\nWhether you’re bringing a beloved favourite, an underrated gem, or the book you just can’t stop thinking about, come along for a cosy book club session filled with stories, recommendations, and lively discussion! From fantasy to romance, thrillers to non-fiction, every book has a story worth sharing.\nBring a book, bring your opinions, and leave with a TBR list longer than you came with. After all, the only thing better than getting lost in a good book is finding people who love them just as much as you do!"
+  },
+  {
+    "id": 30,
+    "slug": "debate-season-1-round-6-2026",
+    "title": "Debate Season 1 | Round 6",
+    "category": "Debating",
+    "date": "2026-11-02",
+    "startsAt": "2026-11-02T17:00:00+00:00",
+    "endsAt": "2026-11-02T20:00:00+00:00",
+    "time": "17:00–20:00",
+    "registrationLink": "https://luma.com/nbzotuiw",
+    "location": "Crown Court (C303), Curzon Building",
+    "description": "Round 6 of the society’s first debate season. Further round details to be announced.",
+    "tags": [
+      "In Person"
+    ],
+    "competitionId": "debate-season-1-2026"
+  },
+  {
+    "id": 31,
+    "slug": "university-of-law-barrister-workshop-november-2026",
+    "title": "University of Law | Barrister Workshop",
+    "category": "Careers",
+    "date": "2026-11-03",
+    "startsAt": "2026-11-03T17:00:00+00:00",
+    "endsAt": "2026-11-03T19:00:00+00:00",
+    "time": "17:00–19:00",
+    "registrationLink": "https://luma.com/c38f09m4",
+    "location": "Curzon Building, room to be confirmed",
+    "description": "A barrister workshop with the University of Law. Further session details to be announced.",
+    "tags": [
+      "In Person"
+    ],
+    "collaborators": [
+      {
+        "name": "University of Law"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "mooting-season-1-round-3-november-2026",
+    "title": "Moot Season 1 | Round 3",
+    "category": "Mooting",
+    "date": "2026-11-04",
+    "startsAt": "2026-11-04T16:00:00+00:00",
+    "endsAt": "2026-11-04T20:00:00+00:00",
+    "time": "16:00–20:00",
+    "registrationLink": "https://luma.com/alv8c8ey",
+    "location": "Crown Court (C303), Curzon Building",
+    "description": "Round 3 of the society’s first mooting season. Case details to be announced.",
+    "tags": [
+      "In Person"
+    ],
+    "competitionId": "mooting-season-1-2026"
+  },
+  {
+    "id": 33,
+    "slug": "lawsoc-her-space-debate-november-2026",
+    "title": "LawSoc x Her Space Debate Collab",
+    "category": "Debating",
+    "date": "2026-11-10",
+    "startsAt": "2026-11-10T17:00:00+00:00",
+    "endsAt": "2026-11-10T20:00:00+00:00",
+    "time": "17:00–20:00",
+    "registrationLink": "https://luma.com/hg36183m",
+    "location": "Curzon Building, room to be confirmed",
+    "description": "A collaborative debate with BCU Law & Debating Society and Her Space. Further details to be announced.",
+    "tags": [
+      "In Person"
+    ],
+    "collaborators": [
+      {
+        "name": "Her Space"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "second-public-speaking-workshop-november-2026",
+    "title": "Second Public Speaking Workshop",
+    "category": "Skills",
+    "date": "2026-11-12",
+    "startsAt": "2026-11-12T17:00:00+00:00",
+    "endsAt": "2026-11-12T19:00:00+00:00",
+    "time": "17:00–19:00",
+    "registrationLink": "https://luma.com/63wlzkfp",
+    "location": "Crown Court (C303), Curzon Building",
+    "description": "Develop your public speaking skills with Maryam Ahmed, from sharpening your delivery to turning a speech into a compelling argument.",
+    "tags": [
+      "In Person"
+    ],
+    "speakers": [
+      "Maryam Ahmed"
+    ],
+    "fullDescription": "Public Speaking for Beginners led by Maryam Ahmed | Head of Development at BCU Law & Debating Society.\nThis workshop will explore the skills to turn your speech into a compelling argument worth listening to.\nWhether you want to develop or practice your skills, sharpen your delivery or learn to command a room, this is the workshop for you."
+  },
+  {
+    "id": 35,
+    "slug": "debate-season-1-round-7-2026",
+    "title": "Debate Season 1 | Round 7",
+    "category": "Debating",
+    "date": "2026-11-16",
+    "startsAt": "2026-11-16T17:00:00+00:00",
+    "endsAt": "2026-11-16T20:00:00+00:00",
+    "time": "17:00–20:00",
+    "registrationLink": "https://luma.com/z1d8huma",
+    "location": "Crown Court (C303), Curzon Building",
+    "description": "Round 7 of the society’s first debate season. Motion and format to be announced.",
+    "tags": [
+      "In Person"
+    ],
+    "competitionId": "debate-season-1-2026"
+  },
+  {
+    "id": 36,
+    "slug": "university-of-law-commercial-awareness-november-2026",
+    "title": "University of Law | Commercial Awareness Workshop",
+    "category": "Careers",
+    "date": "2026-11-17",
+    "startsAt": "2026-11-17T17:00:00+00:00",
+    "endsAt": "2026-11-17T19:00:00+00:00",
+    "time": "17:00–19:00",
+    "registrationLink": "https://luma.com/gguggza3",
+    "location": "Curzon Building, room to be confirmed",
+    "description": "A commercial awareness workshop with the University of Law. Further session details to be announced.",
+    "tags": [
+      "In Person"
+    ],
+    "collaborators": [
+      {
+        "name": "University of Law"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "slug": "debate-season-1-round-8-2026",
+    "title": "Debate Season 1 | Round 8",
+    "category": "Debating",
+    "date": "2026-11-23",
+    "startsAt": "2026-11-23T17:00:00+00:00",
+    "endsAt": "2026-11-23T20:00:00+00:00",
+    "time": "17:00–20:00",
+    "registrationLink": "https://luma.com/mynm3lj0",
+    "location": "Crown Court (C303), Curzon Building",
+    "description": "Round 8 of the society’s first debate season. Motion and format to be announced.",
+    "tags": [
+      "In Person"
+    ],
+    "competitionId": "debate-season-1-2026"
+  },
+  {
+    "id": 38,
+    "slug": "book-club-second-meet-up-november-2026",
+    "title": "Book Club | Second Meet Up",
+    "category": "Social",
+    "date": "2026-11-25",
+    "startsAt": "2026-11-25T17:00:00+00:00",
+    "endsAt": "2026-11-25T19:00:00+00:00",
+    "time": "17:00–19:00",
+    "registrationLink": "https://luma.com/hfpxumh2",
+    "location": "Crown Court (C303), Curzon Building",
+    "description": "Join Maryam Ahmed for the second book club meet-up. Bring a book, share recommendations and enjoy a lively discussion.",
+    "tags": [
+      "In Person"
+    ],
+    "speakers": [
+      "Maryam Ahmed"
+    ],
+    "fullDescription": "Law & Debating Society presents Book Club led by Maryam Ahmed | Head of Development.\nONE ROOM | MANY BOOKS!\nWhether you’re bringing a beloved favourite, an underrated gem, or the book you just can’t stop thinking about, come along for a cosy book club session filled with stories, recommendations, and lively discussion! From fantasy to romance, thrillers to non-fiction, every book has a story worth sharing.\nBring a book, bring your opinions, and leave with a TBR list longer than you came with. After all, the only thing better than getting lost in a good book is finding people who love them just as much as you do!"
+  },
+  {
+    "id": 39,
+    "slug": "cv-workshop-careers-service-november-2026",
+    "title": "CV Workshop | Collab with Careers Service",
+    "category": "Careers",
+    "date": "2026-11-26",
+    "time": "13:00–14:00",
+    "startsAt": "2026-11-26T13:00:00+00:00",
+    "endsAt": "2026-11-26T14:00:00+00:00",
+    "registrationLink": "https://luma.com/rj6v987q",
+    "location": "Curzon Building, room to be confirmed",
+    "description": "A CV workshop in collaboration with the Careers Service. Further session details to be announced.",
+    "tags": [
+      "In Person"
+    ],
+    "collaborators": [
+      {
+        "name": "Careers Service"
+      }
     ]
   },
 ];
