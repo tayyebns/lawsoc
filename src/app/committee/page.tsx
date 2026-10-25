@@ -13,13 +13,14 @@ import { committeeMembers } from "@/data/committeeMembers";
 export const metadata: Metadata = {
   title: "Committee",
   description:
-    "Meet the 2026/27 BCU Law & Debating Society executive and intermediary committees, including Head of Development Maryam Ahmad.",
+    "Meet the 2026/27 BCU Law & Debating Society executive, intermediary and subsidiary committees, including Head of Development Maryam Ahmad.",
 };
 
 export default function CommitteePage() {
   const president = committeeMembers.find((m) => m.position === "President");
-  const rest = committeeMembers.filter((m) => m.position !== "President" && m.committee !== "intermediary");
+  const rest = committeeMembers.filter((m) => m.position !== "President" && (m.committee === undefined || m.committee === "executive"));
   const intermediary = committeeMembers.filter((m) => m.committee === "intermediary");
+  const subsidiary = committeeMembers.filter((m) => m.committee === "subsidiary");
 
   return (
     <>
@@ -30,7 +31,7 @@ export default function CommitteePage() {
             Our <em className="not-italic text-gold-400">People</em>
           </>
         }
-        description="Meet the 2026/27 executive and intermediary committees, the students who lead BCU Law & Debating Society and deliver our events, advocacy programme, and professional development initiatives."
+        description="Meet the 2026/27 executive, intermediary and subsidiary committees, the students who lead BCU Law & Debating Society and deliver our events, advocacy programme, and professional development initiatives."
       />
 
       {/* President, featured */}
@@ -116,6 +117,22 @@ export default function CommitteePage() {
           </AnimatedSection>
           <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {intermediary.map((member) => (
+              <StaggerItem key={member.id}>
+                <CommitteeCard member={member} />
+              </StaggerItem>
+            ))}
+          </StaggerContainer>
+        </div>
+      </section>
+
+      <section className="bg-white py-20 md:py-28 border-t border-ink-100">
+        <div className="max-w-7xl mx-auto px-6 lg:px-10">
+          <AnimatedSection className="mb-12">
+            <p className="section-label text-gold-500 mb-3">Subsidiary Committee 2026/27</p>
+            <h2 className="font-serif text-4xl text-navy-900 font-light">Subsidiary Committee</h2>
+          </AnimatedSection>
+          <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {subsidiary.map((member) => (
               <StaggerItem key={member.id}>
                 <CommitteeCard member={member} />
               </StaggerItem>
