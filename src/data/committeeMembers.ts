@@ -184,4 +184,14 @@ export const committeeMembers: CommitteeMember[] = [
     bio: "Nabila serves as Careers Officer for BCU Law & Debating Society.",
     slug: "nabila",
   },
+  {
+    id: 17,
+    name: "Yesmeen Singh",
+    position: "Social Media Officer",
+    committee: "subsidiary",
+    year: "",
+    bio: "Yesmeen Singh serves as Social Media Officer for BCU Law & Debating Society.",
+    photo: "/images/committee/yesmeen-singh.png",
+    slug: "yesmeen-singh",
+  },
 ];
