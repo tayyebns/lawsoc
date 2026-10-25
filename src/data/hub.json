@@ -32,6 +32,22 @@
       "category": "Mooting",
       "href": "/documents/bcu-mooting-marksheet-2026-27.docx",
       "format": "Document"
+    },
+    {
+      "id": "society-constitution-2026-27",
+      "title": "Society Constitution (2026/27)",
+      "description": "The BCU Law Society Constitution for the 2026/27 academic year.",
+      "category": "Governance",
+      "href": "/documents/bcu-law-society-constitution-2026-27.pdf",
+      "format": "PDF"
+    },
+    {
+      "id": "bcusu-bylaws",
+      "title": "BCUSU Bylaws",
+      "description": "The bylaws of Birmingham City University Students’ Union.",
+      "category": "Governance",
+      "href": "/documents/bcusu-byelaws.pdf",
+      "format": "PDF"
     }
   ],
   "podcast": {
