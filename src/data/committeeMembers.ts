@@ -100,6 +100,7 @@ export const committeeMembers: CommitteeMember[] = [
     committee: "subsidiary",
     year: "Second Year LLB Law",
     bio: "Maryam Hussain is a second-year LLB Law student at Birmingham City University, who currently serves as the elected Journalist of the BCU Law Society.\n\nIn her editorial role, Maryam operates and establishes high-quality newsletters and articles outlining: society events, debates, moots and external academic opportunities.\n\nAs a result, Maryam is the co-founder of the BCU Law Society Newsletter and Journal: ‘The Law Society Chronicles’ and ‘Vibes and Statutes’.\n\nMaryam’s publications continously insinuate her strong work-ethic, analytical thinking and writing proficiency as she strives to conform to the highest of calibres.",
+    photo: "/images/committee/maryam-hussain.jpg",
     slug: "maryam-hussain",
   },
   {
@@ -109,6 +110,7 @@ export const committeeMembers: CommitteeMember[] = [
     committee: "subsidiary",
     year: "First Year Law",
     bio: "Kaya Kaur is a first-year Law student and serves as Debating Officer of the BCU Law Society. An accomplished debater with a passion for advocacy and public speaking, she aims to make debating accessible to all students, regardless of experience. She is committed to fostering an inclusive environment where students can challenge perspectives, strengthen their arguments and build confidence in public speaking. Through engaging discussions and debates, she hopes to equip students with transferable skills that support their academic and professional growth.",
+    photo: "/images/committee/kaya-kaur.jpeg",
     slug: "kaya-kaur",
   },
   {
@@ -118,6 +120,7 @@ export const committeeMembers: CommitteeMember[] = [
     committee: "subsidiary",
     year: "Second Year LLB Law",
     bio: "Rafay Sharif is a second-year LLB Law student and the Social Media Officer for the Birmingham City University Law Society. Carrying a track record of First-Class (1:1) grades across his first year, he combines sharp academic rigor with a creative, easy-going approach to student leadership.\n\nBringing his background in digital media and design to the society, Rafay runs our social media channels on the principle of fun, transforming legal education and community events into engaging, vibrant stories. Whether he is producing creative content or connecting with peers, he is passionate about building a welcoming, dynamic community where aspiring lawyers can thrive, connect, and enjoy their university journey.",
+    photo: "/images/committee/rafay-sharif.jpg",
     slug: "rafay-sharif",
   },
   {
@@ -127,6 +130,7 @@ export const committeeMembers: CommitteeMember[] = [
     committee: "subsidiary",
     year: "Third Year Law with Business",
     bio: "Mirah Kauser is a third-year Law with Business student at Birmingham City University and currently serves as Events Manager of the BCU Law Society. Alongside her studies, she is actively involved in student leadership, pro bono work and initiatives that promote legal education, professional development and student engagement.\n\nPreviously, Mirah served as Vice President of the BCU League of Justice Pro Bono Team, where she helped organise charity fundraising initiatives, collaborative events and networking opportunities in support of access to justice. Through weekly bake sales, charity events and partnerships with other university societies and external organisations, she contributed to raising £4,197 for LawWorks and Advocate, surpassing the team’s original fundraising target of £2,098.\n\nAs Events Manager, Mirah is committed to delivering engaging, inclusive and professionally valuable experiences for BCU Law students. From interactive workshops and mooting opportunities to networking events and social activities, she aims to create opportunities that help students build confidence, develop practical legal skills, connect with legal professionals and make the most of their university experience.",
+    photo: "/images/committee/mirah-kauser.jpg",
     slug: "mirah-kauser",
   },
   {
@@ -136,6 +140,7 @@ export const committeeMembers: CommitteeMember[] = [
     committee: "subsidiary",
     year: "Second Year Law",
     bio: "Luyando Chonya is a second-year Law student at Birmingham City University and serves as the Debating Officer of the BCU Law Society. As a passionate public speaker and advocate, he is committed to fostering a culture of constructive debate, helping members develop their advocacy, public speaking and communication skills, and creating an inclusive space where everyone feels empowered to express, challenge and defend their opinions with confidence.",
+    photo: "/images/committee/luyando-chonya.jpg",
     slug: "luyando-chonya",
   },
   {
