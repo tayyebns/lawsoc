@@ -1,3 +1,4 @@
+import { SponsorsSection } from "@/components/home/SponsorsSection";
 import { requestTime } from "@/lib/requestTime";
 import { LatestSection } from "@/components/home/LatestSection";
 import type { Metadata } from "next";
@@ -24,6 +25,7 @@ export default async function HomePage() {
       <EventsPreview initialNow={now} />
       <BenefitsSection />
       <StatsSection />
+      <SponsorsSection />
       <CTASection />
     </>
   );

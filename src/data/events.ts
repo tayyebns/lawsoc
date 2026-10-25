@@ -562,7 +562,7 @@ export const events: Event[] = [
     "time": "17:00–20:00",
     "registrationLink": "https://luma.com/qgv7ncr1",
     "location": "Crown Court (C303), Curzon Building",
-    "description": "Round 5 of the society’s first debate season. Additional motion: “This House believes that Riots are justified when all other peaceful avenues of resistance are exhausted”. Format to be announced.",
+    "description": "Round 5 of the society’s first debate season. Motions: “This House believes that Riots are justified when all other peaceful avenues of resistance are exhausted” and “This House Believes that University is a SCAM!”. Format to be announced.",
     "tags": [
       "In Person"
     ],
