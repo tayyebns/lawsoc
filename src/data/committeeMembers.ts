@@ -9,6 +9,7 @@ export interface CommitteeMember {
   id: number;
   name: string;
   position: string;
+  committee?: "executive" | "intermediary";
   year: string;
   bio: string;
   email?: string;
@@ -57,7 +58,19 @@ export const committeeMembers: CommitteeMember[] = [
     position: "Participation & Inclusion Executive",
     year: "",
     bio: "Salwa Ahmed serves as Participation & Inclusion Executive for BCU Law & Debating Society.",
+    linkedin: "https://www.linkedin.com/in/salwa-a-9066582b3/",
     photo: "/images/committee/salwa-ahmed.png",
     slug: "salwa-ahmed",
+  },
+  {
+    id: 5,
+    name: "Maryam Ahmad",
+    position: "Head of Development",
+    committee: "intermediary",
+    year: "",
+    bio: "Maryam Ahmad serves as Head of Development for BCU Law & Debating Society.",
+    linkedin: "https://www.linkedin.com/in/maryam-a-259297235/",
+    photo: "/images/committee/maryam-ahmad.png",
+    slug: "maryam-ahmad",
   },
 ];
