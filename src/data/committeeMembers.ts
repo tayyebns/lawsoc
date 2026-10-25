@@ -51,4 +51,13 @@ export const committeeMembers: CommitteeMember[] = [
     photo: "/images/committee/gia-dhami.jpg",
     slug: "gia-dhami",
   },
+  {
+    id: 4,
+    name: "Salwa Ahmed",
+    position: "Participation & Inclusion Executive",
+    year: "",
+    bio: "Salwa Ahmed serves as Participation & Inclusion Executive for BCU Law & Debating Society.",
+    photo: "/images/committee/salwa-ahmed.png",
+    slug: "salwa-ahmed",
+  },
 ];
