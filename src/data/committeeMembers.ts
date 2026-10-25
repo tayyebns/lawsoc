@@ -59,7 +59,7 @@ export const committeeMembers: CommitteeMember[] = [
     name: "Salwa Ahmed",
     position: "Participation & Inclusion Executive",
     year: "Second Year LLB Law",
-    bio: "Salwa Ahmed serves as Participation & Inclusion Executive for BCU Law & Debating Society.",
+    bio: "Salwa Ahmed is a second‑year Law student at Birmingham City University, and is currently Participation & Inclusion Executive of the Law and Debating Society. Having actively engaged in debating and mooting throughout her first year, including structured advocacy workshops and competitive moots, she plans to continue sharpening both written and oral advocacy as she progresses through her degree.\n\nIn this role, Salwa supports the society’s goals to widen engagement, ensuring and encouraging students from all backgrounds to participate in opportunities that build their legal reasoning, commercial awareness, and professional skills. Her experiences across client‑facing roles and pro bono services allows her to bring empathy, organisation, and clarity to every responsibility she undertakes.",
     linkedin: "https://www.linkedin.com/in/salwa-a-9066582b3/",
     photo: "/images/committee/salwa-ahmed.png",
     slug: "salwa-ahmed",
