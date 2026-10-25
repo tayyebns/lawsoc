@@ -1,4 +1,4 @@
-import { committeeElection, governanceDocuments } from "@/data/governance";
+import { governanceDocuments } from "@/data/governance";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/shared/PageHero";
 import { CTASection } from "@/components/shared/CTASection";
@@ -32,14 +32,6 @@ export default function CommitteePage() {
         }
         description="Meet the 2026/27 executive and intermediary committees, the students who lead BCU Law & Debating Society and deliver our events, advocacy programme, and professional development initiatives."
       />
-
-      <section className="bg-cream-100 border-b border-ink-200 px-6 py-8">
-        <div className="max-w-7xl mx-auto">
-          <p className="section-label mb-3">Committee Elections</p>
-          <h2 className="text-3xl text-navy-900">{committeeElection.status}</h2>
-          <p className="text-ink-500 mt-3">{committeeElection.description}</p>
-        </div>
-      </section>
 
       {/* President, featured */}
       {president && (
