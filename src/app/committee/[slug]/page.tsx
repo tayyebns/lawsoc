@@ -101,6 +101,10 @@ export default async function CommitteeMemberPage({
                 {member.photo ? (
                   <Image
                     src={member.photo}
+                    style={{
+              objectPosition: member.photoPosition ?? "center",
+              scale: member.photoScale,
+            }}
                     alt={member.name}
                     fill
                     className="object-cover object-center"

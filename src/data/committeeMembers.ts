@@ -15,6 +15,8 @@ export interface CommitteeMember {
   email?: string;
   linkedin?: string;
   photo?: string;
+  photoPosition?: string;
+  photoScale?: number;
   slug: string;
 }
 
@@ -101,6 +103,7 @@ export const committeeMembers: CommitteeMember[] = [
     year: "Second Year LLB Law",
     bio: "Maryam Hussain is a second-year LLB Law student at Birmingham City University, who currently serves as the elected Journalist of the BCU Law Society.\n\nIn her editorial role, Maryam operates and establishes high-quality newsletters and articles outlining: society events, debates, moots and external academic opportunities.\n\nAs a result, Maryam is the co-founder of the BCU Law Society Newsletter and Journal: ‘The Law Society Chronicles’ and ‘Vibes and Statutes’.\n\nMaryam’s publications continously insinuate her strong work-ethic, analytical thinking and writing proficiency as she strives to conform to the highest of calibres.",
     photo: "/images/committee/maryam-hussain.jpg",
+    photoPosition: "center top",
     slug: "maryam-hussain",
   },
   {
@@ -111,6 +114,8 @@ export const committeeMembers: CommitteeMember[] = [
     year: "First Year Law",
     bio: "Kaya Kaur is a first-year Law student and serves as Debating Officer of the BCU Law Society. An accomplished debater with a passion for advocacy and public speaking, she aims to make debating accessible to all students, regardless of experience. She is committed to fostering an inclusive environment where students can challenge perspectives, strengthen their arguments and build confidence in public speaking. Through engaging discussions and debates, she hopes to equip students with transferable skills that support their academic and professional growth.",
     photo: "/images/committee/kaya-kaur.jpeg",
+    photoPosition: "center 35%",
+    photoScale: 1.04,
     slug: "kaya-kaur",
   },
   {

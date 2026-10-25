@@ -24,6 +24,10 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
         {member.photo ? (
           <Image
             src={member.photo}
+                    style={{
+              objectPosition: member.photoPosition ?? "center",
+              scale: member.photoScale,
+            }}
             alt={`${member.name}, ${member.position}`}
             fill
             className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
