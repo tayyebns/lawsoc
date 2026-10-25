@@ -115,7 +115,7 @@ export default function CommitteePage() {
         </div>
       </section>
 
-      {/* Code of Conduct & Handbook */}
+      {/* Code of Conduct & Constitution */}
       <section className="bg-cream-50 py-20 md:py-28 border-t border-ink-100">
         <div className="max-w-4xl mx-auto px-6 lg:px-10 text-center">
           <AnimatedSection>
@@ -123,7 +123,7 @@ export default function CommitteePage() {
               Transparency & Governance
             </p>
             <h2 className="font-serif text-3xl md:text-4xl text-navy-900 font-light mb-6">
-              Code of Conduct &amp; Society Handbook
+              Code of Conduct &amp; Society Constitution
             </h2>
             <div
               className="w-12 h-px bg-gold-500 mx-auto mb-8"
@@ -133,7 +133,7 @@ export default function CommitteePage() {
               We are committed to maintaining a transparent, inclusive, and
               professional environment for all our members. Our Code of Conduct
               outlines the standards expected at all our events, while our
-              Society Handbook provides a comprehensive guide to our governance
+              Society Constitution provides a comprehensive guide to our governance
               and operations.
             </p>
 

@@ -1,3 +1,4 @@
+import { societyStats } from "@/data/societyStats";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 
 export function StatsSection() {
@@ -9,7 +10,7 @@ export function StatsSection() {
             className="font-serif text-navy-900 leading-none"
             style={{ fontSize: "clamp(2.5rem, 5vw, 4rem)" }}
           >
-            270+
+            {societyStats[0].value}
           </p>
           <p className="section-label text-ink-400">Active Members</p>
         </AnimatedSection>

@@ -1,3 +1,4 @@
+import { societyStats } from "@/data/societyStats";
 import type { Metadata } from "next";
 import { PageHero }    from "@/components/shared/PageHero";
 import { CTASection }  from "@/components/shared/CTASection";
@@ -82,7 +83,7 @@ export default function AboutPage() {
             className="font-serif text-navy-900 leading-none"
             style={{ fontSize: "clamp(2.5rem, 5vw, 4rem)" }}
           >
-            270+
+            {societyStats[0].value}
           </p>
           <p className="section-label text-ink-400">Active Members</p>
         </div>

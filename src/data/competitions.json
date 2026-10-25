@@ -84,8 +84,7 @@
         "id": "debate-season-1-results-round-1-2026",
         "number": 1,
         "title": "Legalise the Sale of Human Organs",
-        "startDate": "2026-09-29",
-        "date": "2026-10-01",
+        "date": "2026-09-29",
         "publishedAt": "2026-10-17T10:32:54+00:00",
         "competitionId": "debate-season-1-2026",
         "eventSlug": "debate-season-1-round-1-in-person-2026",
@@ -171,8 +170,7 @@
         "id": "debate-season-1-results-round-2-2026",
         "number": 2,
         "title": "Make Infidelity a Criminal Offence",
-        "startDate": "2026-10-06",
-        "date": "2026-10-08",
+        "date": "2026-10-06",
         "publishedAt": "2026-10-17T10:32:54+00:00",
         "competitionId": "debate-season-1-2026",
         "eventSlug": "debate-season-1-round-2-in-person-2026",
@@ -247,13 +245,9 @@
         "scope": "internal",
         "eventSlugs": [
           "debate-season-1-round-1-in-person-2026",
-          "debate-season-1-round-1-online-2026",
           "debate-season-1-round-2-in-person-2026",
-          "debate-season-1-round-2-online-2026",
           "debate-season-1-round-3-in-person-2026",
-          "debate-season-1-round-3-online-2026",
           "debate-season-1-round-4-in-person-2026",
-          "debate-season-1-round-4-online-2026",
           "sikhs-in-law-gameshow-october-2026",
           "debate-season-1-round-5-2026",
           "debate-season-1-round-6-2026",
@@ -284,7 +278,7 @@
       {
         "id": "mooting-season-1-results-round-1-2026",
         "number": 1,
-        "title": "Season 1, Round 1",
+        "title": "Season 1, Round 1 — Contract Law",
         "date": "2026-10-07",
         "publishedAt": "2026-10-17T10:42:55+00:00",
         "competitionId": "mooting-season-1-2026",
@@ -320,7 +314,7 @@
           "mooting-season-1-round-2-october-2026",
           "mooting-season-1-round-3-november-2026"
         ],
-        "description": "Season 1 mooting competition, with Round 1 on 7 October and a criminal law Round 2 on 21 October 2026. Round 1 final scores are available below; Round 2 results are awaiting publication."
+        "description": "Season 1 mooting competition: Contract Law in Round 1 on 7 October, Criminal Law in Round 2 on 21 October, and Tort Law in Round 3 on 4 November 2026. Round 1 final scores are available below; later results are awaiting publication."
       }
     ],
     "documents": {

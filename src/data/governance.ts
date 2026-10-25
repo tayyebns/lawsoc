@@ -4,6 +4,6 @@ export const committeeElection = {
 };
 export const governanceDocuments: { title: string; href?: string }[] = [
   { title: "Code of Conduct" },
-  { title: "Society Handbook" },
+  { title: "Society Constitution" },
   { title: "Bylaws" },
 ];

@@ -317,12 +317,12 @@ export const events: Event[] = [
   {
     "id": 16,
     "slug": "mooting-season-1-round-1-october-2026",
-    "title": "Mooting Competition: Season 1, Round 1",
+    "title": "Mooting Competition: Season 1, Round 1 — Contract Law",
     "category": "Mooting",
     "date": "2026-10-07",
     "time": "Time not recorded",
     "location": "Venue not recorded",
-    "description": "The first round of the society’s Season 1 mooting competition. The promotional poster withheld the case details. Round 1 final scores are available in the competition record.",
+    "description": "The first round of the society’s Season 1 mooting competition, covering Contract Law. Round 1 final scores are available in the competition record.",
     "competitionId": "mooting-season-1-2026",
     "tags": [
       "Round 1",
@@ -562,7 +562,7 @@ export const events: Event[] = [
     "time": "17:00–20:00",
     "registrationLink": "https://luma.com/qgv7ncr1",
     "location": "Crown Court (C303), Curzon Building",
-    "description": "Round 5 of the society’s first debate season. Motion and format to be announced.",
+    "description": "Round 5 of the society’s first debate season. Additional motion: “This House believes that Riots are justified when all other peaceful avenues of resistance are exhausted”. Format to be announced.",
     "tags": [
       "In Person"
     ],
@@ -629,7 +629,7 @@ export const events: Event[] = [
   {
     "id": 32,
     "slug": "mooting-season-1-round-3-november-2026",
-    "title": "Moot Season 1 | Round 3",
+    "title": "Mooting Competition: Season 1, Round 3 — Tort Law",
     "category": "Mooting",
     "date": "2026-11-04",
     "startsAt": "2026-11-04T16:00:00+00:00",
@@ -637,7 +637,7 @@ export const events: Event[] = [
     "time": "16:00–20:00",
     "registrationLink": "https://luma.com/alv8c8ey",
     "location": "Crown Court (C303), Curzon Building",
-    "description": "Round 3 of the society’s first mooting season. Case details to be announced.",
+    "description": "Round 3 of the society’s first mooting season, covering Tort Law. Further case details to be announced.",
     "tags": [
       "In Person"
     ],

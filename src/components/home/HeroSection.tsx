@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/data/siteConfig";
@@ -9,6 +9,7 @@ import { siteConfig } from "@/data/siteConfig";
 const ease = [0.25, 0.46, 0.45, 0.94] as const;
 
 export function HeroSection() {
+  const reduceMotion = useReducedMotion();
   return (
     <section
       className="relative min-h-screen bg-navy-900 flex flex-col overflow-hidden"
@@ -23,23 +24,6 @@ export function HeroSection() {
         }}
         aria-hidden="true"
       />
-
-      {/* Watermark crest */}
-      <div
-        className="absolute right-0 top-[15%] bottom-[18%] w-[30vw] max-w-[380px] hidden lg:flex items-center justify-center pointer-events-none"
-        aria-hidden="true"
-      >
-        <div className="relative w-full h-full opacity-[0.045]">
-          <Image
-            src="/images/branding/Logo.png"
-            alt=""
-            fill
-            className="object-contain"
-            sizes="380px"
-          />
-        </div>
-        <div className="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-gold-500/20 to-transparent" />
-      </div>
 
       {/* Top meta */}
       <motion.div
@@ -58,10 +42,9 @@ export function HeroSection() {
       </motion.div>
 
       {/* Headline */}
-      <div className="relative z-10 flex-1 flex flex-col justify-center px-6 lg:px-10 pb-4">
+      <div className="relative z-10 flex-1 grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(240px,30%)] px-6 lg:px-10 py-8">
         <motion.h1
-          className="font-serif text-white leading-[0.92] tracking-tight"
-          style={{ fontSize: "clamp(3.25rem, 9vw, 8.5rem)" }}
+          className="font-serif text-white leading-[0.92] tracking-tight text-[clamp(3.25rem,9vw,8.5rem)] lg:text-[clamp(3.25rem,7vw,8.5rem)]"
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.85, ease, delay: 0.15 }}
@@ -74,6 +57,21 @@ export function HeroSection() {
           </span>
           <em className="not-italic text-gold-400">Dinners.</em>
         </motion.h1>
+        <motion.div
+          className="relative aspect-square w-44 sm:w-56 lg:w-full max-w-[380px] justify-self-center overflow-hidden rounded-full bg-white shadow-2xl ring-1 ring-gold-500/30"
+          initial={reduceMotion ? false : { x: 100 }}
+          animate={{ x: 0 }}
+          transition={{ duration: reduceMotion ? 0 : 0.9, ease, delay: 0.2 }}
+        >
+          <Image
+            src="/images/branding/Logo.png"
+            alt="BCU Law Society crest, since 2017"
+            fill
+            priority
+            className="object-contain scale-[1.18]"
+            sizes="(min-width: 1024px) 30vw, (min-width: 640px) 224px, 176px"
+          />
+        </motion.div>
       </div>
 
       {/* Bottom bar */}
