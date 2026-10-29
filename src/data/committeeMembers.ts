@@ -118,16 +118,6 @@ export const committeeMembers: CommitteeMember[] = [
     slug: "rafay-sharif",
   },
   {
-    id: 11,
-    name: "Mirah Kauser",
-    position: "Events Manager",
-    committee: "subsidiary",
-    year: "Third Year Law with Business",
-    bio: "Mirah Kauser is a third-year Law with Business student at Birmingham City University and currently serves as Events Manager of the BCU Law Society. Alongside her studies, she is actively involved in student leadership, pro bono work and initiatives that promote legal education, professional development and student engagement.\n\nPreviously, Mirah served as Vice President of the BCU League of Justice Pro Bono Team, where she helped organise charity fundraising initiatives, collaborative events and networking opportunities in support of access to justice. Through weekly bake sales, charity events and partnerships with other university societies and external organisations, she contributed to raising £4,197 for LawWorks and Advocate, surpassing the team’s original fundraising target of £2,098.\n\nAs Events Manager, Mirah is committed to delivering engaging, inclusive and professionally valuable experiences for BCU Law students. From interactive workshops and mooting opportunities to networking events and social activities, she aims to create opportunities that help students build confidence, develop practical legal skills, connect with legal professionals and make the most of their university experience.",
-    photo: "/images/committee/mirah-kauser.jpg",
-    slug: "mirah-kauser",
-  },
-  {
     id: 12,
     name: "Luyando Chonya",
     position: "Debating Officer",
