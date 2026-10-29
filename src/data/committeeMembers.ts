@@ -44,17 +44,6 @@ export const committeeMembers: CommitteeMember[] = [
     slug: "mursal-hottak",
   },
   {
-    id: 3,
-    name: "Gia Dhami",
-    position: "Treasurer",
-    year: "LLB Law, Birmingham City University",
-    bio: "Gia Dhami is a Law student at Birmingham City University and currently serves as Treasurer of the BCU Law Society. Previously, she was President of the League of Justice Pro Bono Team during the 2025/26 academic year, where she led the growth of the organisation from 12 to over 80 active members and helped raise more than £2,600 for charity through the Law School Challenge. Passionate about access to justice, leadership, and student development, Gia has contributed extensive volunteering hours across a range of legal and pro bono initiatives. Her dedication was recognised nationally when she was shortlisted for Best Contribution by an Individual at the 2026 LawWorks and Attorney General's Student Pro Bono Awards. As Treasurer, she is committed to supporting opportunities that help students develop practical legal skills, expand their professional networks, and enhance their employability throughout their legal careers.",
-    email: "lawsociety@bcusu.com",
-    linkedin: "https://www.linkedin.com/in/gia-dhami/",
-    photo: "/images/committee/gia-dhami.jpg",
-    slug: "gia-dhami",
-  },
-  {
     id: 4,
     name: "Salwa Ahmed",
     position: "Participation & Inclusion Executive",
