@@ -172,8 +172,8 @@ export const committeeMembers: CommitteeMember[] = [
     committee: "subsidiary",
     year: "",
     bio: "Yesmeen Singh serves as Social Media Officer for BCU Law & Debating Society.",
-    photo: "/images/committee/yesmeen-singh.png",
-    photoPosition: "27% center",
+    photo: "/images/committee/yesmeen-singh.jpg",
+    photoPosition: "center",
     slug: "yesmeen-singh",
   },
 ];
