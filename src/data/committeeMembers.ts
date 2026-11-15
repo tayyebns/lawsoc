@@ -82,6 +82,8 @@ export const committeeMembers: CommitteeMember[] = [
     committee: "subsidiary",
     year: "First Year LLB Law",
     bio: "Malaikah Ramzan is a first-year LLB Law student at Birmingham City University and a journalist for the BCU Law and Debating Society. A keen writer and occasional debater with a strong interest in legal affairs, she contributes articles on case law, global affairs, and career advice, drawing on her research, communication, and advocacy skills.\n\nIn this role, Malaikah helps produce the society's newsletter, keeping fellow students informed on developments in the law while highlighting opportunities to build their confidence and professional skills. She is also co-founder of the society's newsletter and journal, The Law Society Chronicles and Vibes and Statutes. She is passionate about encouraging law students to engage with competitions, networking opportunities, and practical experiences that prepare them for successful careers in the legal profession.",
+    photo: "/images/committee/malaikah-ramzan.jpg",
+    photoPosition: "center 20%",
     slug: "malaikah-ramzan",
   },
   {
