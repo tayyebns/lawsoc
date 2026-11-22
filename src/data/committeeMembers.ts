@@ -168,10 +168,10 @@ export const committeeMembers: CommitteeMember[] = [
   {
     id: 17,
     name: "Yesmeen Singh",
-    position: "Social Media Officer",
+    position: "Social Media Manager",
     committee: "subsidiary",
-    year: "",
-    bio: "Yesmeen Singh serves as Social Media Officer for BCU Law & Debating Society.",
+    year: "First Year Law",
+    bio: "Yesmeen is a first-year Law student at Birmingham City University and serves as the Law Society’s Social Media Manager. She is responsible for managing the society’s digital presence, developing content, promoting events and highlighting the society’s activities and initiatives. Through her role, she aims to strengthen member engagement and maintain a professional, informative and accessible online presence for the Law Society.",
     photo: "/images/committee/yesmeen-singh.jpg",
     photoPosition: "center",
     slug: "yesmeen-singh",
