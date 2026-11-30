@@ -59,9 +59,11 @@ function TbcTag() {
 export function CalendarClient({
   items,
   initialNow,
+  viewSwitch,
 }: {
   items: CalendarItem[];
   initialNow: number;
+  viewSwitch?: React.ReactNode;
 }) {
   const now = useNow(initialNow);
   const today = londonDate(now);
@@ -101,6 +103,14 @@ export function CalendarClient({
   return (
     <section className="bg-cream-50 py-14 md:py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        {viewSwitch && (
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-8 pb-6 border-b border-ink-200">
+            <p className="text-ink-500 text-sm max-w-md">
+              Every date in the society’s term plan, including those still to be confirmed.
+            </p>
+            {viewSwitch}
+          </div>
+        )}
         {/* Month controls */}
         <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
           <h2 className="font-serif text-3xl md:text-4xl text-navy-900" aria-live="polite">

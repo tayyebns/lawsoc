@@ -40,6 +40,7 @@ function formatDate(iso: string) {
 interface EventsClientProps {
   allEvents: Event[];
   initialNow: number;
+  viewSwitch?: React.ReactNode;
 }
 
 function EventRow({ event }: { event: Event }) {
@@ -122,7 +123,7 @@ function EventRow({ event }: { event: Event }) {
   );
 }
 
-export function EventsClient({ allEvents, initialNow }: EventsClientProps) {
+export function EventsClient({ allEvents, initialNow, viewSwitch }: EventsClientProps) {
   const [tab, setTab] = useState<"upcoming" | "past">("upcoming");
   const grouped = categoriseEvents(allEvents, useNow(initialNow));
   const events = grouped[tab];
@@ -132,7 +133,7 @@ export function EventsClient({ allEvents, initialNow }: EventsClientProps) {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* Tabs only */}
         <div
-          className="flex mb-8 pb-6 border-b border-ink-200"
+          className="flex flex-wrap gap-y-4 mb-8 pb-6 border-b border-ink-200"
           role="group"
           aria-label="Choose upcoming or past events"
         >
@@ -151,12 +152,7 @@ export function EventsClient({ allEvents, initialNow }: EventsClientProps) {
               {t === "upcoming" ? "Upcoming Events" : "Past Events"}
             </button>
           ))}
-          <Link
-            href="/calendar"
-            className="ml-auto self-center font-sans text-[0.65rem] font-semibold tracking-widest uppercase text-gold-700 hover:text-navy-900 transition-colors"
-          >
-            Calendar view →
-          </Link>
+          <div className="w-full sm:w-auto sm:ml-auto self-center">{viewSwitch}</div>
         </div>
 
         {events.length === 0 ? (

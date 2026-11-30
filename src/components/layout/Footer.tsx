@@ -6,7 +6,6 @@ const footerNav = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/events", label: "Events" },
-  { href: "/calendar", label: "Calendar" },
   { href: "/competitions", label: "Competitions" },
   { href: "/committee", label: "Committee" },
   { href: "/publications", label: "Publications" },
