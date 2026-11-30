@@ -34,7 +34,7 @@ export function CompetitionNavigation({ mobile = false, onNavigate }: { mobile?:
     }}>
       <div className={`flex items-center ${mobile ? "border-b border-white/10" : ""}`}>
         <Link href="/competitions" onClick={close} aria-current={pathname === "/competitions" ? "page" : undefined}
-          className={`${mobile ? "flex-1 py-3.5 text-sm font-medium tracking-wide" : "px-2 xl:px-3 py-2 text-[0.7rem] font-semibold tracking-[0.14em] uppercase"} font-sans rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 ${active ? "text-gold-400" : "text-white/70 hover:text-white"}`}>
+          className={`${mobile ? "flex-1 py-3.5 text-sm font-medium tracking-wide" : "whitespace-nowrap px-1.5 xl:px-2 py-2 text-[0.7rem] font-semibold tracking-[0.1em] uppercase"} font-sans rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 ${active ? "text-gold-400" : "text-white/70 hover:text-white"}`}>
           Competitions
         </Link>
         <button ref={toggle} type="button" aria-label="Competition options" aria-expanded={open} aria-controls={id}

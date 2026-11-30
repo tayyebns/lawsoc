@@ -13,6 +13,7 @@ const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/events", label: "Events" },
+  { href: "/calendar", label: "Calendar" },
   { href: "/competitions", label: "Competitions" },
   { href: "/committee", label: "Committee" },
   { href: "/publications", label: "Publications" },
@@ -71,7 +72,7 @@ export function Navbar() {
                 priority
               />
             </div>
-            <div className="hidden sm:block">
+            <div className="hidden sm:block lg:max-xl:hidden whitespace-nowrap">
               <p className="font-sans text-[0.6rem] font-semibold tracking-[0.2em] uppercase text-gold-500 leading-none">
                 Birmingham City University
               </p>
@@ -87,7 +88,7 @@ export function Navbar() {
               <li key={href}>
                 {href === "/competitions" ? <CompetitionNavigation  /> : <Link
                   href={href}
-                  className={`relative px-2 xl:px-3 py-2 font-sans text-[0.7rem] font-semibold tracking-[0.14em] uppercase transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded
+                  className={`relative inline-block whitespace-nowrap px-1.5 xl:px-2 py-2 font-sans text-[0.7rem] font-semibold tracking-[0.1em] uppercase transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded
                     ${
                       isActive(href)
                         ? "text-gold-400"
@@ -114,7 +115,7 @@ export function Navbar() {
               href={siteConfig.joinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:inline-flex items-center gap-2 font-sans text-[0.65rem] font-semibold tracking-[0.16em] uppercase bg-gold-500 text-navy-900 px-5 py-2.5 hover:bg-gold-400 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-300"
+              className="hidden md:inline-flex items-center gap-2 whitespace-nowrap font-sans text-[0.65rem] font-semibold tracking-[0.16em] uppercase bg-gold-500 text-navy-900 px-5 py-2.5 hover:bg-gold-400 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-300"
             >
               Join Our Society
               <svg

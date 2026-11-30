@@ -151,6 +151,12 @@ export function EventsClient({ allEvents, initialNow }: EventsClientProps) {
               {t === "upcoming" ? "Upcoming Events" : "Past Events"}
             </button>
           ))}
+          <Link
+            href="/calendar"
+            className="ml-auto self-center font-sans text-[0.65rem] font-semibold tracking-widest uppercase text-gold-700 hover:text-navy-900 transition-colors"
+          >
+            Calendar view →
+          </Link>
         </div>
 
         {events.length === 0 ? (
