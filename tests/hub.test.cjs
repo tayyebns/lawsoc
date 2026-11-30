@@ -345,3 +345,24 @@ test("participant breakdown distinguishes an actual zero from an absent result",
   const { participantBreakdown } = require("../src/lib/leaderboard.ts");
   assert.deepEqual(participantBreakdown([round(1, [["a", 0]]), round(2, [["b", 5]])], "a").map(r => r.score), [0, null]);
 });
+
+test("calendar entries are valid, ordered and not duplicated by event pages", () => {
+  const { calendarEntries } = require("../src/data/calendar.ts");
+  const { buildCalendarItems, parseStart } = require("../src/lib/calendar.ts");
+  const categories = new Set(["Careers", "Skills", "Mooting", "Networking", "Debating", "Social", "Inclusion"]);
+  for (const entry of calendarEntries) {
+    assert.match(entry.date, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(Number.isFinite(Date.parse(entry.date)), entry.date);
+    assert.ok(categories.has(entry.category), entry.title);
+    assert.ok(["confirmed", "tbc"].includes(entry.status), entry.title);
+    assert.ok(!events.some((e) => e.date === entry.date && e.title === entry.title), `${entry.title} duplicates an event page`);
+  }
+  assert.equal(parseStart("4–7 pm"), 16 * 60);
+  assert.equal(parseStart("2–3:30 pm"), 14 * 60);
+  assert.equal(parseStart("5 pm onwards"), 17 * 60);
+  assert.equal(parseStart(undefined), null);
+  const items = buildCalendarItems(events, calendarEntries);
+  assert.equal(items.length, events.length + calendarEntries.length);
+  for (let i = 1; i < items.length; i++) assert.ok(items[i - 1].date <= items[i].date);
+  assert.ok(items.find((i) => i.title === "Karaoke Night").status === "confirmed");
+});

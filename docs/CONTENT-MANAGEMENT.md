@@ -6,6 +6,8 @@ The site retains Next.js 16, React, Tailwind CSS and the existing navy/gold desi
 
 Add an `Event` record to `src/data/events.ts`. Keep past records in that same array: never manually move or delete them. Use a unique numeric `id`, unique `slug`, title, category, `date` (`YYYY-MM-DD`), display `time`, location and description. Keep long descriptions in `fullDescription`, paragraphs separated by `\n\n`. Copy existing records as a template. Every event also appears automatically on the Events Calendar (`/calendar`); no separate calendar entry is needed.
 
+Dates that don't need a full event page (TBC debates, book clubs, socials from the annual events calendar) go in `src/data/calendar.ts` instead: `date`, `title`, `category`, `status` (`confirmed` or `tbc`) and optional `time`/`location`. They appear on the calendar only. When an entry gets a registration link or poster, move it to `events.ts` and delete the calendar entry so it isn't listed twice (a test checks for same-date, same-title duplicates).
+
 When confirmed, supply `startsAt` and `endsAt` as full ISO timestamps with the correct UK offset: `+00:00` in GMT, `+01:00` in BST. Multi-day events use their actual final end timestamp. The event becomes past at `endsAt`. When an end time is unknown, the archive policy is the end of the advertised day in Europe/London; this is not presented as a scheduled end time. Confirm unknown end times when possible.
 
 Upcoming events sort earliest first; past events sort latest first. The homepage uses the same selector. Date-sensitive pages render at request time and open pages recheck every second and on focus. For same-day events with unknown start times, their order is based on their date and ID until a confirmed start time is supplied.

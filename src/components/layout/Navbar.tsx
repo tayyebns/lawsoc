@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { CompetitionNavigation } from "./CompetitionNavigation";
 import Image from "next/image";
+import { NavIndicator } from "./NavIndicator";
 import { usePathname } from "next/navigation";
 import { siteConfig } from "@/data/siteConfig";
 import { MobileMenu } from "./MobileMenu";
@@ -48,12 +49,12 @@ export function Navbar() {
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300
           ${
             scrolled
-              ? "bg-navy-900/98 backdrop-blur-sm shadow-[0_1px_0_rgba(201,165,90,0.15)]"
+              ? "bg-navy-900/85 backdrop-blur-md shadow-[0_1px_0_rgba(201,165,90,0.18),0_8px_24px_rgba(0,0,0,0.25)]"
               : "bg-navy-900"
           }`}
       >
         <nav
-          className="max-w-7xl mx-auto px-6 lg:px-10 h-16 md:h-18 flex items-center justify-between"
+          className={`max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between transition-[height] duration-300 ${scrolled ? "h-14" : "h-16 md:h-[4.5rem]"}`}
           aria-label="Main navigation"
         >
           {/* Logo */}
@@ -69,7 +70,7 @@ export function Navbar() {
                 fill
                 className="object-contain"
                 sizes="32px"
-                priority
+                preload
               />
             </div>
             <div className="hidden sm:block lg:max-xl:hidden whitespace-nowrap">
@@ -83,12 +84,12 @@ export function Navbar() {
           </Link>
 
           {/* Desktop nav links */}
-          <ul className="hidden lg:flex items-center gap-1" role="list">
+          <ul className="hidden lg:flex items-center gap-0.5" role="list">
             {navLinks.map(({ href, label }) => (
               <li key={href}>
                 {href === "/competitions" ? <CompetitionNavigation  /> : <Link
                   href={href}
-                  className={`relative inline-block whitespace-nowrap px-1.5 xl:px-2 py-2 font-sans text-[0.7rem] font-semibold tracking-[0.1em] uppercase transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded
+                  className={`nav-link group relative inline-flex items-center h-9 whitespace-nowrap px-1.5 xl:px-2 font-sans text-[0.7rem] font-semibold tracking-[0.1em] uppercase transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 rounded
                     ${
                       isActive(href)
                         ? "text-gold-400"
@@ -97,11 +98,10 @@ export function Navbar() {
                   aria-current={isActive(href) ? "page" : undefined}
                 >
                   {label}
-                  {isActive(href) && (
-                    <span
-                      className="absolute bottom-0 left-4 right-4 h-px bg-gold-500"
-                      aria-hidden="true"
-                    />
+                  {isActive(href) ? (
+                    <NavIndicator />
+                  ) : (
+                    <span className="nav-hover-line" aria-hidden="true" />
                   )}
                 </Link>}
               </li>

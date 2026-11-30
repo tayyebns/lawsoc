@@ -72,9 +72,11 @@ export const events: Event[] = [
     title: "The Grand Moot",
     category: "Mooting",
     date: "2026-11-27",
+    startsAt: "2026-11-27T14:00:00+00:00",
+    endsAt: "2026-11-27T18:00:00+00:00",
     competitionId: "grand-moot-2026",
     registrationPending: true,
-    time: "Time to be announced",
+    time: "2:00–6:00 PM",
     location: "University of Birmingham",
     registrationLink: "https://www.bcusu.com/organisation/law/",
     description:
