@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { PageHero } from "@/components/shared/PageHero";
 import { EmptyState } from "@/components/shared/EmptyState";
 import { ResourceLibrary } from "@/components/publications/ResourceLibrary";
@@ -45,32 +46,95 @@ export default function PublicationsPage() {
         <section id="journal" className="hub-section">
           <p className="section-label mb-3">Society writing</p>
           <h2 className="text-4xl text-navy-900 mb-8">Journal</h2>
-          <EmptyState
-            title="Work in Progress"
-            description="Our journal is taking shape as a home for the society’s academic and legal writing, research commentary and student publications. Articles will be published here when ready."
-          />
-          {publications.length > 0 && (
-            <div className="grid md:grid-cols-3 gap-6 mt-8">
-              {publications.map((p) => (
-                <article key={p.id} className="hub-card">
-                  <p className="text-ink-500 text-sm mb-3">
-                    {p.category} · {formatDate(p.date)}
-                  </p>
-                  <h3 className="text-2xl text-navy-900">{p.title}</h3>
-                  <p className="text-ink-500 mt-4">{p.description}</p>
-                  {p.author && (
-                    <p className="text-ink-700 mt-3">By {p.author}</p>
-                  )}
-                  <a
-                    href={p.link}
-                    className="hub-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
+          {publications.length === 0 ? (
+            <EmptyState
+              title="Work in Progress"
+              description="Our journal is taking shape as a home for the society’s academic and legal writing, research commentary and student publications. Articles will be published here when ready."
+            />
+          ) : (
+            <div className="space-y-8">
+              {[...publications]
+                .sort((a, b) => b.date.localeCompare(a.date))
+                .map((p) => (
+                  <article
+                    key={p.id}
+                    className="hub-card grid md:grid-cols-12 gap-8 items-start"
                   >
-                    Read {p.title} ↗
-                  </a>
-                </article>
-              ))}
+                    {p.image && (
+                      <a
+                        href={p.pages ? `/publications/${p.slug}` : p.link}
+                        className="md:col-span-4 block group"
+                        tabIndex={-1}
+                        aria-hidden="true"
+                      >
+                        <Image
+                          src={p.image}
+                          alt={p.imageAlt ?? ""}
+                          width={900}
+                          height={1125}
+                          className="w-full h-auto border border-ink-200 shadow-sm transition-transform duration-300 group-hover:-translate-y-1"
+                          sizes="(min-width: 768px) 30vw, 100vw"
+                        />
+                      </a>
+                    )}
+                    <div className={p.image ? "md:col-span-8" : "md:col-span-12"}>
+                      <p className="text-ink-500 text-sm mb-3">
+                        {p.category} · {formatDate(p.date)}
+                      </p>
+                      <h3 className="text-3xl md:text-4xl text-navy-900">
+                        {p.title}
+                      </h3>
+                      <p className="text-ink-500 mt-4">{p.description}</p>
+                      {p.contents && p.contents.length > 0 && (
+                        <div className="mt-6">
+                          <p className="section-label mb-3">In this edition</p>
+                          <ul className="border-t border-ink-200">
+                            {p.contents.map((item) => (
+                              <li
+                                key={item.title}
+                                className="py-3 border-b border-ink-200"
+                              >
+                                <p className="text-[0.65rem] font-semibold tracking-widest uppercase text-gold-700">
+                                  {item.section}
+                                </p>
+                                <p className="text-navy-900 mt-1">
+                                  {item.title}
+                                </p>
+                                {item.author && (
+                                  <p className="text-ink-500 text-sm mt-1">
+                                    By {item.author}
+                                  </p>
+                                )}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+                      {p.author && (
+                        <p className="text-ink-700 mt-5 text-sm">
+                          By {p.author}
+                        </p>
+                      )}
+                      <div className="flex flex-wrap gap-3 mt-6">
+                        {p.pages && (
+                          <Link
+                            href={`/publications/${p.slug}`}
+                            className="inline-flex items-center gap-2 h-11 px-5 bg-navy-900 text-white text-xs font-semibold tracking-widest uppercase hover:bg-navy-700 transition-colors"
+                          >
+                            Read online →
+                          </Link>
+                        )}
+                        <a
+                          href={p.link}
+                          download
+                          className="inline-flex items-center gap-2 h-11 px-5 border border-navy-900 text-navy-900 text-xs font-semibold tracking-widest uppercase hover:bg-navy-900 hover:text-white transition-colors"
+                        >
+                          Download PDF{p.fileSize ? ` · ${p.fileSize.replace(/^PDF,\s*/, "")}` : ""}
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                ))}
             </div>
           )}
         </section>

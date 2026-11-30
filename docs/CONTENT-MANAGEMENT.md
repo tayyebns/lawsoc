@@ -4,7 +4,7 @@ The site retains Next.js 16, React, Tailwind CSS and the existing navy/gold desi
 
 ## Events
 
-Add an `Event` record to `src/data/events.ts`. Keep past records in that same array: never manually move or delete them. Use a unique numeric `id`, unique `slug`, title, category, `date` (`YYYY-MM-DD`), display `time`, location and description. Keep long descriptions in `fullDescription`, paragraphs separated by `\n\n`. Copy existing records as a template.
+Add an `Event` record to `src/data/events.ts`. Keep past records in that same array: never manually move or delete them. Use a unique numeric `id`, unique `slug`, title, category, `date` (`YYYY-MM-DD`), display `time`, location and description. Keep long descriptions in `fullDescription`, paragraphs separated by `\n\n`. Copy existing records as a template. Every event also appears automatically on the Events Calendar (`/calendar`); no separate calendar entry is needed.
 
 When confirmed, supply `startsAt` and `endsAt` as full ISO timestamps with the correct UK offset: `+00:00` in GMT, `+01:00` in BST. Multi-day events use their actual final end timestamp. The event becomes past at `endsAt`. When an end time is unknown, the archive policy is the end of the advertised day in Europe/London; this is not presented as a scheduled end time. Confirm unknown end times when possible.
 
@@ -42,7 +42,16 @@ Prefer a `reference` instead of copying records: `{ "type": "event", "id": "exis
 
 Add learning materials to `resources` in `src/data/hub.json`: unique `id`, title, description, category, optional `href`, and optional `format` (`PDF`, `Document`, `Presentation`, `External link`). Categories become filter choices automatically. Upload files to `public/documents/` and use descriptive filenames. Omit a missing link to show a pending message. Keep competition handbooks and mark sheets in competition data.
 
-Journal writing uses `src/data/publications.ts`, retaining the existing title, category, date, description, author, link and optional image structure. The Journal is currently marked Work in Progress; remove that status once the editorial team approves launch. No articles have been invented.
+Journal editions live in `src/data/publications.ts` (title, `slug`, category, date, description, author, `link` to the PDF, optional cover `image`, `fileSize`, `contents`). Put the PDF in `public/documents/`. Canva exports can be very large; keep the web copy under ~10 MB.
+
+To give an edition the flip-book reader at `/publications/<slug>`, render its pages to images and list them in `pages` with `pageWidth`/`pageHeight`:
+
+```sh
+mkdir -p public/images/publications/<slug>
+pdftoppm -scale-to-x 1400 -scale-to-y -1 -jpeg -jpegopt quality=80 edition.pdf public/images/publications/<slug>/page
+```
+
+The reader shows two-page spreads on wide screens and single pages on phones, supports swipe, tap, arrow keys and full screen, and offers the PDF as a download. Editions without `pages` show only the download link.
 
 Configure `podcast` in `hub.json`: description, optional `poster: { src, alt }`, optional `spotifyUrl`, and `episodes`. Each episode has a unique id, title, description and optional actual date and Spotify URL. Missing streaming links remain plain text. Use the society’s supplied artwork only.
 
