@@ -16,7 +16,7 @@ const variantClasses: Record<Variant, string> = {
   primary:
     "bg-navy-900 text-white hover:bg-navy-800 border border-navy-900 hover:border-navy-800",
   secondary:
-    "bg-transparent text-navy-900 border border-navy-900 hover:bg-navy-900 hover:text-white",
+    "bg-transparent text-navy-900 border border-navy-900 hover:bg-gold-500 hover:border-gold-500 hover:text-navy-950",
   ghost:
     "bg-transparent text-white border border-white/30 hover:border-white hover:bg-white/10",
   gold:

@@ -43,6 +43,7 @@ export default async function EventsPage({
       ) : (
         <EventsClient
           allEvents={events}
+          entries={buildCalendarItems([], calendarEntries)}
           initialNow={now}
           viewSwitch={<ViewSwitch current="list" />}
         />

@@ -154,6 +154,9 @@ html.dark {
 }
 
 /* ── Restore original dark values inside navy-background sections ──
+   Note: the selector also matches hover:/focus: variants such as
+   hover:bg-navy-900, so never use a navy background only on hover on a
+   light surface; the element's text turns dark navy in dark mode.
    Hero, Navbar, Footer, CTA, Splash, Mobile Menu, etc. all use
    bg-navy-* classes and should remain dark with white text.          */
 html.dark

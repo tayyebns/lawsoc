@@ -2,14 +2,11 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { categoriseEvents } from "@/lib/events";
+import { categoriseEvents, londonDate } from "@/lib/events";
+import { type CalendarItem, isPastItem, londonMinutes } from "@/lib/calendar";
 import { useNow } from "@/hooks/useNow";
 import type { Event } from "@/data/events";
-import {
-  AnimatedSection,
-  StaggerContainer,
-  StaggerItem,
-} from "@/components/ui/AnimatedSection";
+import { AnimatedSection } from "@/components/ui/AnimatedSection";
 
 const categoryColour: Record<string, string> = {
   Careers: "text-gold-700",
@@ -39,8 +36,61 @@ function formatDate(iso: string) {
 
 interface EventsClientProps {
   allEvents: Event[];
+  // Calendar-only dates (no event page) from src/data/calendar.ts
+  entries?: CalendarItem[];
   initialNow: number;
   viewSwitch?: React.ReactNode;
+}
+
+type Row =
+  | { kind: "event"; key: string; date: string; start: number; event: Event }
+  | { kind: "entry"; key: string; date: string; start: number; entry: CalendarItem };
+
+const NO_TIME = 24 * 60;
+
+function monthHeading(iso: string) {
+  return new Date(`${iso.slice(0, 7)}-01T12:00:00Z`).toLocaleDateString("en-GB", {
+    timeZone: "UTC",
+    month: "long",
+    year: "numeric",
+  });
+}
+
+// A date from the term plan without its own event page: same layout, not a link.
+function EntryRow({ entry }: { entry: CalendarItem }) {
+  const date = formatDate(entry.date);
+  return (
+    <div className="grid grid-cols-12 gap-4 items-start py-6 border-b border-ink-200 -mx-6 px-6 lg:-mx-10 lg:px-10">
+      <div className="col-span-2 sm:col-span-1 flex-shrink-0 pt-0.5">
+        <p className="font-sans text-2xl md:text-3xl font-semibold text-navy-900 leading-none tabular-nums">
+          {date.day}
+        </p>
+        <p className="font-sans text-[0.6rem] font-semibold tracking-widest uppercase text-gold-700 mt-0.5">
+          {date.month} {entry.date.slice(0, 4)}
+        </p>
+      </div>
+      <div className="hidden md:flex col-span-2 items-start pt-2">
+        <span className={`font-sans text-[0.6rem] font-semibold tracking-widest uppercase ${categoryColour[entry.category] ?? "text-ink-400"}`}>
+          {entry.category}
+        </span>
+      </div>
+      <div className="col-span-10 sm:col-span-11 md:col-span-9">
+        <h3 className="font-serif text-navy-900 leading-snug" style={{ fontSize: "clamp(1.1rem, 1.5vw, 1.3rem)" }}>
+          {entry.title}
+          {entry.status === "tbc" && (
+            <span className="inline-block align-middle ml-2 px-1.5 py-px text-[0.55rem] font-sans font-semibold tracking-widest uppercase text-gold-700 border border-dashed border-gold-600 leading-tight">
+              TBC
+            </span>
+          )}
+        </h3>
+        <p className="text-ink-400 text-xs font-sans mt-1.5">
+          {[entry.time ?? (entry.status === "tbc" ? "Time to be confirmed" : null), entry.location]
+            .filter(Boolean)
+            .join(" · ") || "Details to follow"}
+        </p>
+      </div>
+    </div>
+  );
 }
 
 function EventRow({ event }: { event: Event }) {
@@ -123,10 +173,47 @@ function EventRow({ event }: { event: Event }) {
   );
 }
 
-export function EventsClient({ allEvents, initialNow, viewSwitch }: EventsClientProps) {
+export function EventsClient({ allEvents, entries = [], initialNow, viewSwitch }: EventsClientProps) {
   const [tab, setTab] = useState<"upcoming" | "past">("upcoming");
-  const grouped = categoriseEvents(allEvents, useNow(initialNow));
-  const events = grouped[tab];
+  const now = useNow(initialNow);
+  const today = londonDate(now);
+  const grouped = categoriseEvents(allEvents, now);
+  const toRow = (event: Event): Row => ({
+    kind: "event",
+    key: `event-${event.id}`,
+    date: event.date,
+    start: event.startsAt ? londonMinutes(event.startsAt) : NO_TIME,
+    event,
+  });
+  const entryRow = (entry: CalendarItem): Row => ({
+    kind: "entry",
+    key: entry.key,
+    date: entry.date,
+    start: entry.start ?? NO_TIME,
+    entry,
+  });
+  const byTime = (a: Row, b: Row) => a.date.localeCompare(b.date) || a.start - b.start;
+  // Unconfirmed dates that have passed are left out of Past Events.
+  const rows: Row[] =
+    tab === "upcoming"
+      ? [
+          ...grouped.upcoming.map(toRow),
+          ...entries.filter((e) => !isPastItem(e, now, today)).map(entryRow),
+        ].sort(byTime)
+      : [
+          ...grouped.past.map(toRow),
+          ...entries
+            .filter((e) => isPastItem(e, now, today) && e.status === "confirmed")
+            .map(entryRow),
+        ]
+          .sort(byTime)
+          .reverse();
+  const months: { label: string; rows: Row[] }[] = [];
+  for (const row of rows) {
+    const label = monthHeading(row.date);
+    if (months.at(-1)?.label !== label) months.push({ label, rows: [] });
+    months.at(-1)!.rows.push(row);
+  }
 
   return (
     <section className="bg-cream-50 py-14 md:py-20">
@@ -155,7 +242,7 @@ export function EventsClient({ allEvents, initialNow, viewSwitch }: EventsClient
           <div className="w-full sm:w-auto sm:ml-auto self-center">{viewSwitch}</div>
         </div>
 
-        {events.length === 0 ? (
+        {rows.length === 0 ? (
           <AnimatedSection className="py-20 text-center">
             <p className="font-serif text-3xl text-navy-900 mb-3">
               No events to show
@@ -166,33 +253,29 @@ export function EventsClient({ allEvents, initialNow, viewSwitch }: EventsClient
           </AnimatedSection>
         ) : (
           <>
-            <div className="hidden md:grid grid-cols-12 gap-4 pb-3 -mx-6 px-6 lg:-mx-10 lg:px-10">
-              <div className="col-span-1" />
-              <div className="col-span-2">
-                <p className="section-label text-ink-500">Category</p>
-              </div>
-              <div className="col-span-6">
-                <p className="section-label text-ink-500">Event</p>
-              </div>
-              <div className="col-span-3 text-right">
-                <p className="section-label text-ink-500">Capacity</p>
-              </div>
-            </div>
-            <div className="border-t border-ink-200">
-              <StaggerContainer key={tab} className="space-y-0">
-                {events.map((event) => (
-                  <StaggerItem key={event.id}>
-                    <EventRow event={event} />
-                  </StaggerItem>
-                ))}
-              </StaggerContainer>
-            </div>
+            {tab === "upcoming" && entries.length > 0 && (
+              <p className="text-ink-500 text-sm mb-6">
+                Events marked TBC are still being confirmed. Select an event for full details and registration.
+              </p>
+            )}
+            {months.map(({ label, rows: monthRows }) => (
+              <section key={label} aria-label={label} className="mb-10 last:mb-0">
+                <h2 className="section-label mb-0 pb-3 border-b border-ink-200">{label}</h2>
+                {monthRows.map((row) =>
+                  row.kind === "event" ? (
+                    <EventRow key={row.key} event={row.event} />
+                  ) : (
+                    <EntryRow key={row.key} entry={row.entry} />
+                  ),
+                )}
+              </section>
+            ))}
           </>
         )}
 
-        {events.length > 0 && (
+        {rows.length > 0 && (
           <p className="mt-8 text-ink-500 text-xs font-sans">
-            {events.length} {events.length === 1 ? "event" : "events"}
+            {rows.length} {rows.length === 1 ? "event" : "events"}
           </p>
         )}
       </div>

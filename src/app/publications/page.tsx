@@ -119,7 +119,7 @@ export default function PublicationsPage() {
                         {p.pages && (
                           <Link
                             href={`/publications/${p.slug}`}
-                            className="inline-flex items-center gap-2 h-11 px-5 bg-navy-900 text-white text-xs font-semibold tracking-widest uppercase hover:bg-navy-700 transition-colors"
+                            className="inline-flex items-center gap-2 h-11 px-5 bg-gold-500 text-navy-950 text-xs font-semibold tracking-widest uppercase hover:bg-gold-400 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-300"
                           >
                             Read online →
                           </Link>
@@ -127,7 +127,7 @@ export default function PublicationsPage() {
                         <a
                           href={p.link}
                           download
-                          className="inline-flex items-center gap-2 h-11 px-5 border border-navy-900 text-navy-900 text-xs font-semibold tracking-widest uppercase hover:bg-navy-900 hover:text-white transition-colors"
+                          className="inline-flex items-center gap-2 h-11 px-5 border border-gold-600 text-gold-700 text-xs font-semibold tracking-widest uppercase hover:bg-gold-500 hover:border-gold-500 hover:text-navy-950 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-300"
                         >
                           Download PDF{p.fileSize ? ` · ${p.fileSize.replace(/^PDF,\s*/, "")}` : ""}
                         </a>

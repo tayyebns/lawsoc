@@ -30,7 +30,7 @@ export function parseStart(time?: string): number | null {
   return hour > 23 || minute > 59 ? null : hour * 60 + minute;
 }
 
-function londonMinutes(iso: string) {
+export function londonMinutes(iso: string) {
   const [h, m] = new Date(iso)
     .toLocaleTimeString("en-GB", { timeZone: "Europe/London", hour: "2-digit", minute: "2-digit" })
     .split(":")
