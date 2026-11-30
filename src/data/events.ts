@@ -562,7 +562,7 @@ export const events: Event[] = [
     "time": "17:00–20:00",
     "registrationLink": "https://luma.com/qgv7ncr1",
     "location": "Crown Court (C303), Curzon Building",
-    "description": "Round 5 of the society’s first debate season. Motions: “This House believes that Riots are justified when all other peaceful avenues of resistance are exhausted” and “This House Believes that University is a SCAM!”. Format to be announced.",
+    "description": "Round 5 of the society’s first debate season. Motions: “This House believes that Riots are justified when all other peaceful avenues of resistance are exhausted” and “This House Believes that University is a SCAM!”. Scores (after moderation) are available in the competition record.",
     "tags": [
       "In Person"
     ],
@@ -599,7 +599,7 @@ export const events: Event[] = [
     "time": "17:00–20:00",
     "registrationLink": "https://luma.com/nbzotuiw",
     "location": "Crown Court (C303), Curzon Building",
-    "description": "Round 6 of the society’s first debate season. Further round details to be announced.",
+    "description": "Round 6 of the society’s first debate season, themed “Art & Artist”. Scores are available in the competition record.",
     "tags": [
       "In Person"
     ],
@@ -695,7 +695,12 @@ export const events: Event[] = [
     "time": "17:00–20:00",
     "registrationLink": "https://luma.com/z1d8huma",
     "location": "Crown Court (C303), Curzon Building",
-    "description": "Round 7 of the society’s first debate season. Motion and format to be announced.",
+    "description": "Round 7 of the society’s first debate season: a collaboration with BCU Computing Society on AI and developers. Scores are available in the competition record.",
+    "collaborators": [
+      {
+        "name": "BCU Computing Society"
+      }
+    ],
     "tags": [
       "In Person"
     ],
@@ -733,7 +738,7 @@ export const events: Event[] = [
     "time": "17:00–20:00",
     "registrationLink": "https://luma.com/mynm3lj0",
     "location": "Crown Court (C303), Curzon Building",
-    "description": "Round 8 of the society’s first debate season. Motion and format to be announced.",
+    "description": "Round 8 of the society’s first debate season. Congratulations to Kaya for winning Round 8, with a special appearance from our President, Armaanpreet Singh. Scores are available in the competition record.",
     "tags": [
       "In Person"
     ],
@@ -779,5 +784,45 @@ export const events: Event[] = [
         "name": "Careers Service"
       }
     ]
+  },
+  {
+    id: 40,
+    slug: "ncc-2027-registration-deadline",
+    title: "National Combined Competition 2027: Registration Deadline",
+    category: "Mooting",
+    date: "2026-12-11",
+    endsAt: "2026-12-11T23:59:00+00:00",
+    time: "Closes 23:59",
+    location: "Online registration",
+    organiser: "partner",
+    partnerName: "National Combined Competition",
+    competitionId: "ncc-2027",
+    registrationLink: "https://forms.gle/MagSx5uaevWhMNEd6",
+    description:
+      "Registration for the National Combined Mock Trial & Moot Court Competition 2027 closes at 23:59 on 11 December 2026. A rare chance to engage directly in advocacy without the medium of a written submission round.",
+    fullDescription:
+      "The National Combined Mock Trial & Moot Court Competition (“NCC”) 2027 is a rare chance for students to engage directly in advocacy without the medium of a written submission round. Registration is free and closes at 23:59 on 11 December 2026.\n\nEligibility: open to part-time or full-time students who will be on any course at a higher education institution as of 31 May 2027. Participants may not have qualified to practise law in any jurisdiction, or have previously reached the Semi-Final round of the competition.\n\nTeams: each institution may put forward one team of two eligible participants, and the same two participants must take part in every round. Registration must be made by a member of the institution’s faculty, or on their behalf with their express consent. If you are interested in representing BCU, contact the society.\n\nFormat: five in-person rounds, each scored out of 160 per team. Mock trials (fact-finding, heard in the High Court, Magistrates’ Court or Crown Court) and moots (points of law, heard in the Court of Appeal or UK Supreme Court) each have 64 minutes of speaking time.\n\nTimetable: 1st Preliminary Round (mock trial) before 24 January 2027 · 2nd Preliminary Round (moot) before 24 February 2027, after which the top eight teams advance · Quarter-Final (mock trial and moot) before 24 March 2027 · Semi-Final before 24 April 2027 · Final on a date to be confirmed, no later than 31 May 2027.\n\nContact: the Competition Convenor, Jonathan Martin, at nationalcombinedcompetition@gmail.com.",
+    tags: ["External Competition", "Mock Trial", "Moot", "Free Entry"],
+    featured: true,
+  },
+  {
+    id: 41,
+    slug: "inner-temple-intervarsity-moot-january-2027",
+    title: "Inner Temple Intervarsity Moot 2027",
+    category: "Mooting",
+    date: "2027-01-31",
+    startsAt: "2027-01-31T09:00:00+00:00",
+    time: "9:00 am into the evening",
+    location: "Venue to be confirmed",
+    organiser: "partner",
+    partnerName: "Inner Temple",
+    competitionId: "inner-temple-intervarsity-moot-2027",
+    registrationPending: true,
+    description:
+      "Inner Temple’s 2027 Intervarsity Moot, with the champions awarded the King of Bhutan Cup. Applications close at 23:59 on 1 January 2027.",
+    fullDescription:
+      "Inner Temple’s 2027 Intervarsity Moot takes place on Sunday 31 January 2027, from 9 am into the evening. The champions of the moot will be awarded the King of Bhutan Cup.\n\nDeadline: 23:59 on 1 January 2027.\n\nEligibility: competitors should be from a university and should not yet have secured pupillage. Eligible courses include qualifying law degrees (LLB and GDL) and non-law degrees. BTC students are not eligible.\n\nThe registration link will be added once confirmed.",
+    tags: ["External Competition", "Moot", "King of Bhutan Cup"],
+    featured: true,
   },
 ];

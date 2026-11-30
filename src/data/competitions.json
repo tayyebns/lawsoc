@@ -77,6 +77,38 @@
       {
         "id": "isa",
         "name": "Isa"
+      },
+      {
+        "id": "khadija",
+        "name": "Khadija"
+      },
+      {
+        "id": "amaan",
+        "name": "Amaan"
+      },
+      {
+        "id": "mirsab",
+        "name": "Mirsab"
+      },
+      {
+        "id": "saif",
+        "name": "Saif"
+      },
+      {
+        "id": "ayaan",
+        "name": "Ayaan"
+      },
+      {
+        "id": "rabab",
+        "name": "Rabab"
+      },
+      {
+        "id": "hassan",
+        "name": "Hassan"
+      },
+      {
+        "id": "maryam",
+        "name": "Maryam"
       }
     ],
     "rounds": [
@@ -236,6 +268,373 @@
             "score": 41
           }
         ]
+      },
+      {
+        "id": "debate-season-1-results-round-3-2026",
+        "number": 3,
+        "title": "The UK’s Parliamentary Monarchy System Is Outdated",
+        "date": "2026-10-13",
+        "publishedAt": "2026-11-30T21:15:00+00:00",
+        "competitionId": "debate-season-1-2026",
+        "eventSlug": "debate-season-1-round-3-in-person-2026",
+        "results": [
+          {
+            "participantId": "ridwan",
+            "nameAsPublished": "Ridwan",
+            "score": 79
+          },
+          {
+            "participantId": "kaya",
+            "nameAsPublished": "Kaya",
+            "score": 75.5
+          },
+          {
+            "participantId": "nathaniel",
+            "nameAsPublished": "Nathaniel",
+            "score": 59
+          },
+          {
+            "participantId": "ayaan",
+            "nameAsPublished": "Ayaan",
+            "score": 57.5
+          },
+          {
+            "participantId": "rafay",
+            "nameAsPublished": "Rafay",
+            "score": 56.5
+          },
+          {
+            "participantId": "adna-yusuf",
+            "nameAsPublished": "Adna",
+            "score": 50.5
+          },
+          {
+            "participantId": "adham",
+            "nameAsPublished": "Adham",
+            "score": 49.5
+          },
+          {
+            "participantId": "rabab",
+            "nameAsPublished": "Rabab",
+            "score": 47
+          },
+          {
+            "participantId": "mirah",
+            "nameAsPublished": "Mirah",
+            "score": 44
+          }
+        ]
+      },
+      {
+        "id": "debate-season-1-results-round-4-2026",
+        "number": 4,
+        "title": "Software Piracy and Game Affordability",
+        "date": "2026-10-20",
+        "publishedAt": "2026-11-30T21:15:00+00:00",
+        "competitionId": "debate-season-1-2026",
+        "eventSlug": "debate-season-1-round-4-in-person-2026",
+        "results": [
+          {
+            "participantId": "ridwan",
+            "nameAsPublished": "Ridwan",
+            "score": 77.5
+          },
+          {
+            "participantId": "kaya",
+            "nameAsPublished": "Kaya",
+            "score": 73
+          },
+          {
+            "participantId": "luyando",
+            "nameAsPublished": "Luyando",
+            "score": 69
+          },
+          {
+            "participantId": "nathaniel",
+            "nameAsPublished": "Nathaniel",
+            "score": 64.5
+          },
+          {
+            "participantId": "isa",
+            "nameAsPublished": "Isa",
+            "score": 60.5
+          },
+          {
+            "participantId": "adham",
+            "nameAsPublished": "Adham",
+            "score": 60
+          },
+          {
+            "participantId": "hassan",
+            "nameAsPublished": "Hassan",
+            "score": 59
+          },
+          {
+            "participantId": "adna-yusuf",
+            "nameAsPublished": "Adna",
+            "score": 58
+          },
+          {
+            "participantId": "salwa",
+            "nameAsPublished": "Salwa",
+            "score": 54.5
+          },
+          {
+            "participantId": "khadija",
+            "nameAsPublished": "Khadija",
+            "score": 54
+          },
+          {
+            "participantId": "mirsab",
+            "nameAsPublished": "Mirsab",
+            "score": 45.5
+          }
+        ]
+      },
+      {
+        "id": "debate-season-1-results-round-5-2026",
+        "number": 5,
+        "title": "Riots and University",
+        "date": "2026-10-27",
+        "publishedAt": "2026-11-30T21:15:00+00:00",
+        "competitionId": "debate-season-1-2026",
+        "eventSlug": "debate-season-1-round-5-2026",
+        "results": [
+          {
+            "participantId": "rafay",
+            "nameAsPublished": "Rafay",
+            "score": 70.5
+          },
+          {
+            "participantId": "maryam",
+            "nameAsPublished": "Maryam",
+            "score": 70
+          },
+          {
+            "participantId": "luyando",
+            "nameAsPublished": "Luyando",
+            "score": 65
+          },
+          {
+            "participantId": "ayaan",
+            "nameAsPublished": "Ayaan",
+            "score": 64.5
+          },
+          {
+            "participantId": "ridwan",
+            "nameAsPublished": "Ridwan",
+            "score": 63.5
+          },
+          {
+            "participantId": "adham",
+            "nameAsPublished": "Adham",
+            "score": 62.5
+          },
+          {
+            "participantId": "adna-yusuf",
+            "nameAsPublished": "Adna",
+            "score": 61.5
+          },
+          {
+            "participantId": "khadija",
+            "nameAsPublished": "Khadija",
+            "score": 60
+          },
+          {
+            "participantId": "salwa",
+            "nameAsPublished": "Salwa",
+            "score": 57.5
+          },
+          {
+            "participantId": "nathaniel",
+            "nameAsPublished": "Nathaniel",
+            "score": 57
+          },
+          {
+            "participantId": "kaya",
+            "nameAsPublished": "Kaya",
+            "score": 54.5
+          },
+          {
+            "participantId": "malaika",
+            "nameAsPublished": "Malaikah",
+            "score": 53
+          },
+          {
+            "participantId": "fahima",
+            "nameAsPublished": "Fahima",
+            "score": 52
+          },
+          {
+            "participantId": "mariam",
+            "nameAsPublished": "Mariam",
+            "score": 51.5
+          }
+        ]
+      },
+      {
+        "id": "debate-season-1-results-round-6-2026",
+        "number": 6,
+        "title": "Art & Artist",
+        "date": "2026-11-02",
+        "publishedAt": "2026-11-30T12:00:00+00:00",
+        "competitionId": "debate-season-1-2026",
+        "eventSlug": "debate-season-1-round-6-2026",
+        "results": [
+          {
+            "participantId": "kaya",
+            "nameAsPublished": "Kaya",
+            "score": 70
+          },
+          {
+            "participantId": "khadija",
+            "nameAsPublished": "Khadija",
+            "score": 68
+          },
+          {
+            "participantId": "ridwan",
+            "nameAsPublished": "Ridwan",
+            "score": 66
+          },
+          {
+            "participantId": "salwa",
+            "nameAsPublished": "Salwa",
+            "score": 61
+          },
+          {
+            "participantId": "nathaniel",
+            "nameAsPublished": "Nathaniel",
+            "score": 59
+          },
+          {
+            "participantId": "adna-yusuf",
+            "nameAsPublished": "Adna",
+            "score": 57.5
+          },
+          {
+            "participantId": "isa",
+            "nameAsPublished": "Isa",
+            "score": 55.5
+          },
+          {
+            "participantId": "adham",
+            "nameAsPublished": "Adham",
+            "score": 54
+          },
+          {
+            "participantId": "malaika",
+            "nameAsPublished": "Malaika",
+            "score": 53
+          },
+          {
+            "participantId": "amaan",
+            "nameAsPublished": "Amaan",
+            "score": 51.5
+          }
+        ]
+      },
+      {
+        "id": "debate-season-1-results-round-7-2026",
+        "number": 7,
+        "title": "CompSoc Collab: AI and Developers",
+        "date": "2026-11-16",
+        "publishedAt": "2026-11-30T12:00:00+00:00",
+        "competitionId": "debate-season-1-2026",
+        "eventSlug": "debate-season-1-round-7-2026",
+        "results": [
+          {
+            "participantId": "ridwan",
+            "nameAsPublished": "Ridwan",
+            "score": 60
+          },
+          {
+            "participantId": "nathaniel",
+            "nameAsPublished": "Nathaniel",
+            "score": 59.5
+          },
+          {
+            "participantId": "isa",
+            "nameAsPublished": "Isa",
+            "score": 57.5
+          },
+          {
+            "participantId": "mirsab",
+            "nameAsPublished": "Mirsab",
+            "score": 55.5
+          },
+          {
+            "participantId": "bilal",
+            "nameAsPublished": "Bilal",
+            "score": 54
+          },
+          {
+            "participantId": "rafay",
+            "nameAsPublished": "Rafay",
+            "score": 53.5
+          },
+          {
+            "participantId": "luyando",
+            "nameAsPublished": "Luyando",
+            "score": 49
+          },
+          {
+            "participantId": "adham",
+            "nameAsPublished": "Adham",
+            "score": 45
+          },
+          {
+            "participantId": "saif",
+            "nameAsPublished": "Saif",
+            "score": 44
+          }
+        ]
+      },
+      {
+        "id": "debate-season-1-results-round-8-2026",
+        "number": 8,
+        "title": "Season 1 Round 8",
+        "date": "2026-11-23",
+        "publishedAt": "2026-11-30T21:15:00+00:00",
+        "competitionId": "debate-season-1-2026",
+        "eventSlug": "debate-season-1-round-8-2026",
+        "results": [
+          {
+            "participantId": "kaya",
+            "nameAsPublished": "Kaya",
+            "score": 79,
+            "winner": true
+          },
+          {
+            "participantId": "ridwan",
+            "nameAsPublished": "Ridwan",
+            "score": 77.5,
+            "winner": false
+          },
+          {
+            "participantId": "isa",
+            "nameAsPublished": "Isa",
+            "score": 63,
+            "winner": false
+          },
+          {
+            "participantId": "nathaniel",
+            "nameAsPublished": "Nathaniel",
+            "score": 62.5,
+            "winner": false
+          },
+          {
+            "participantId": "salwa",
+            "nameAsPublished": "Salwa",
+            "score": 62,
+            "winner": false
+          },
+          {
+            "participantId": "amaan",
+            "nameAsPublished": "Amaan",
+            "score": 58,
+            "winner": false
+          }
+        ]
       }
     ],
     "competitions": [
@@ -254,7 +653,7 @@
           "debate-season-1-round-7-2026",
           "debate-season-1-round-8-2026"
         ],
-        "description": "Debate Season 1 includes rounds on organ sales, infidelity, the UK’s parliamentary monarchy system and software piracy, plus an advertised bonus speed-debate at the Sikhs in Law Gameshow Night. Scores for Rounds 1 and 2 are available below; later results are awaiting publication."
+        "description": "Debate Season 1 includes rounds on organ sales, infidelity, the UK’s parliamentary monarchy system and software piracy, plus an advertised bonus speed-debate at the Sikhs in Law Gameshow Night. Scores for all eight rounds are available below. Bonus points from the Sikhs in Law speed-debate are awaiting publication."
       }
     ],
     "documents": {
@@ -304,6 +703,24 @@
           "the-grand-moot-november-2026"
         ],
         "description": "A collaborative mooting competition with ELSA Birmingham at the University of Birmingham."
+      },
+      {
+        "id": "ncc-2027",
+        "title": "National Combined Mock Trial & Moot Court Competition 2027",
+        "scope": "external",
+        "eventSlugs": [
+          "ncc-2027-registration-deadline"
+        ],
+        "description": "The National Combined Competition (“NCC”) is a rare chance to engage directly in advocacy without a written submission round. Each institution enters one team of two, competing across five in-person rounds of mock trials and moots, from January to a final by 31 May 2027. Registration is free and closes at 23:59 on 11 December 2026."
+      },
+      {
+        "id": "inner-temple-intervarsity-moot-2027",
+        "title": "Inner Temple Intervarsity Moot 2027",
+        "scope": "external",
+        "eventSlugs": [
+          "inner-temple-intervarsity-moot-january-2027"
+        ],
+        "description": "Inner Temple’s 2027 Intervarsity Moot takes place on Sunday 31 January 2027, from 9 am into the evening. The champions will be awarded the King of Bhutan Cup. Applications close at 23:59 on 1 January 2027."
       },
       {
         "id": "mooting-season-1-2026",

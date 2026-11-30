@@ -57,9 +57,11 @@ export function CompetitionSection({
                       .map((e) => (
                         <EventCard key={e.id} event={e} variant="compact" />
                       ))}
-                    <a href={`#${discipline}-history`} className="hub-link">
-                      Round results and history →
-                    </a>
+                    {data.rounds.some((r) => r.competitionId === c.id) && (
+                      <a href={`#${discipline}-history`} className="hub-link">
+                        Round results and history →
+                      </a>
+                    )}
                   </article>
                 ))
             )}

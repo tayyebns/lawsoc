@@ -191,8 +191,10 @@ test("events sort both ways and next event changes without data movement", () =>
     4,
   );
   assert.equal(
-    categoriseEvents(events, Date.parse("2026-11-28T00:00:00Z")).upcoming
-      .length,
+    categoriseEvents(
+      events,
+      Math.max(...events.map(e => Date.parse(e.endsAt ?? `${e.date}T23:59:59Z`))) + 86400000,
+    ).upcoming.length,
     0,
   );
   assert.equal(categoriseEvents([], now).upcoming[0], undefined);
@@ -331,7 +333,7 @@ test("round history sorts the supplied points and preserves published name varia
 test("participant breakdown orders rounds and preserves decimals and missing scores", () => {
   const { participantBreakdown } = require("../src/lib/leaderboard.ts");
   const data = competitionData.debating;
-  const reversed = [...data.rounds].reverse();
+  const reversed = data.rounds.filter(r => r.number <= 2).reverse();
   assert.deepEqual(participantBreakdown(reversed, "salwa").map(r => [r.number, r.score, r.cumulative]), [[1, 54.6, 54.6], [2, 57.5, 112.1]]);
   assert.deepEqual(participantBreakdown(reversed, "jamie").map(r => [r.score, r.cumulative]), [[61.5, 61.5], [null, 61.5]]);
   assert.deepEqual(participantBreakdown(reversed, "uzair").map(r => [r.score, r.cumulative]), [[null, 0], [50, 50]]);
